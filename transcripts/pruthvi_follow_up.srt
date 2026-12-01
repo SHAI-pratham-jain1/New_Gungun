@@ -1,0 +1,1756 @@
+1
+00:02:00,000 --> 00:02:07,060
+Brahnika isa senth vipa upajpayeshwaniy pappi hai
+
+2
+00:02:07,060 --> 00:02:10,240
+Bra霍tna isi and sushma hai
+
+3
+00:02:10,240 --> 00:02:15,699
+Holograni isi kom airplane
+
+4
+00:02:45,699 --> 00:02:48,319
+qu
+
+5
+00:02:48,319 --> 00:02:49,759
+qu
+
+6
+00:02:49,759 --> 00:02:51,939
+qu
+
+7
+00:02:51,939 --> 00:03:07,039
+qu
+
+8
+00:03:07,039 --> 00:03:08,019
+qu
+
+9
+00:03:08,019 --> 00:03:08,780
+qu
+
+10
+00:03:08,780 --> 00:03:10,120
+co
+
+11
+00:03:10,120 --> 00:03:14,579
+ale
+
+12
+00:03:44,580 --> 00:04:09,900
+अद्व कोंकिया थतागादे करुजाानी यूनरिये Program Healthcare
+
+13
+00:04:09,900 --> 00:04:12,939
+और मैंजगे स nostro आनजी एक주는 कियाяютासे, अख्राया कुडिवाग करूँ करू्य версी एका,िझा जोक सलवागख पीन आफ वो, और सिद्प साँर साईिंस हasterd, tov.
+
+14
+00:04:12,939 --> 00:04:14,939
+ने Jo All those photos will look at multiple...
+
+15
+00:04:14,939 --> 00:04:18,279
+edereen ृ Engineers
+
+16
+00:04:18,279 --> 00:04:20,279
+मुननी वाल्द करे ृन יותר सलने ता..
+
+17
+00:04:20,279 --> 00:04:24,679
+were available to prevent COVID-19. Hey, this has been pulled out from multiple different reports.
+
+18
+00:04:30,679 --> 00:04:34,199
+So this is the level of granularity we are looking at in our final submission.
+
+19
+00:04:39,079 --> 00:04:44,839
+So, any question, queries, anything that you want to add?
+
+20
+00:04:44,839 --> 00:04:49,959
+How is the versioning happening? Version control happening here?
+
+21
+00:04:52,439 --> 00:04:58,919
+I go to review and feedback. So, I will tell you. For example, this is
+
+22
+00:05:03,159 --> 00:05:08,759
+I asked it to generate a couple of things. For example, this efficacy. Now,
+
+23
+00:05:09,559 --> 00:05:13,319
+something else was generated previously. Now I asked it to rephrase this.
+
+24
+00:05:13,319 --> 00:05:19,719
+So, a version 2 has been generated. I can go back to version 1 or I can stay on version 2.
+
+25
+00:05:21,159 --> 00:05:26,759
+And once I am happy with this version or once I am happy with all of the changes in version 2.
+
+26
+00:05:26,759 --> 00:05:32,920
+For example, efficacy evaluation meh ne sir phia change kar hai. Study patients meh ne isko
+
+27
+00:05:32,920 --> 00:05:38,759
+chhota kar vaya thoda sir. Or title page meh ne isko bolaya can you make this a little shorter.
+
+28
+00:05:38,920 --> 00:05:43,879
+So, these are the inputs that I have provided to it for the next version that I want to generate.
+
+29
+00:05:43,879 --> 00:05:49,480
+At this point of time, this has not been incorporated into the final PDF or world file.
+
+30
+00:05:49,480 --> 00:05:55,319
+This is still separate. I am still on version 1. Once I give the go ahead and once I click on
+
+31
+00:05:55,319 --> 00:06:01,000
+combine it to final report, at that point of time version 2 would be published. And the new version
+
+32
+00:06:01,000 --> 00:06:07,639
+would be version 2 for the entire document. Then, once you export that, you can export it via PDF
+
+33
+00:06:07,639 --> 00:06:13,079
+or world file. But that would be version 2 that would be exported. If you want to see version 1,
+
+34
+00:06:13,079 --> 00:06:19,159
+you can see it on the basis of just clicking over here going to version 1 review panel.
+
+35
+00:06:20,519 --> 00:06:25,639
+Okay, will I be able to compare two documents version 1 and version 2? What are all the changes
+
+36
+00:06:25,639 --> 00:06:32,199
+that has happened? So, once I click on regenerate this particular section,
+
+37
+00:06:32,599 --> 00:06:36,039
+I will showcase it to you.
+
+38
+00:06:41,399 --> 00:06:44,599
+It will take a little bit of time. That's why I am not generating it live
+
+39
+00:06:44,599 --> 00:06:48,360
+because it will take at least 5 to 10 minutes just to generate that.
+
+40
+00:06:49,399 --> 00:06:53,240
+Creating a clinical study report. So, this is what it would look like.
+
+41
+00:06:57,000 --> 00:06:57,639
+Where is it?
+
+42
+00:06:57,639 --> 00:07:01,479
+Yeah.
+
+43
+00:07:05,719 --> 00:07:09,319
+You can compare it at the moment you click on regenerate section.
+
+44
+00:07:11,719 --> 00:07:17,719
+So, you do not have to wait for version combination and then going forward. You can directly,
+
+45
+00:07:17,719 --> 00:07:22,919
+once you give the go ahead, only then it would be accepted and only then will version 2 be even
+
+46
+00:07:22,920 --> 00:07:31,000
+possible. Does it make sense? Sorry. So, these are two different versions that it is comparing right now.
+
+47
+00:07:31,960 --> 00:07:37,560
+So, I will tell you what will happen. Without generating the next version, it is doing the
+
+48
+00:07:38,040 --> 00:07:55,000
+comparison. So, I will add comment over here. This is too long and you make it shorter.
+
+49
+00:07:57,319 --> 00:08:03,079
+So, this is my comment. I will click on regenerate section.
+
+50
+00:08:04,039 --> 00:08:07,639
+It will start working on the entire piece.
+
+51
+00:08:09,959 --> 00:08:15,959
+For all of the sections. Then you will be able to see. You will be able to compare
+
+52
+00:08:16,519 --> 00:08:21,399
+one is to one. What was in version one and what is the new version that has been generated.
+
+53
+00:08:23,479 --> 00:08:29,399
+This is what I was trying to showcase. This is what it would look like. Version one over here
+
+54
+00:08:29,399 --> 00:08:35,000
+and version or the new piece it has regenerated. Because I mentioned hey this is too long. So,
+
+55
+00:08:35,000 --> 00:08:40,600
+once I click on accept or reject. If I click on accept, then it will take that solution or it
+
+56
+00:08:40,600 --> 00:08:46,679
+will take that as the final version that hey now I am ready to submit this. This is my current version
+
+57
+00:08:46,679 --> 00:08:55,319
+and then or I can reject it and ask it to work on it again. Okay. Once I am happy with all of the
+
+58
+00:08:55,320 --> 00:09:01,400
+changes, I can combine it into a final report. That would then be my final version two. That would
+
+59
+00:09:02,200 --> 00:09:08,840
+be available across the board for the reviewers, for the writers who are incorporated or whatever
+
+60
+00:09:08,840 --> 00:09:17,240
+you want to assign whoever you want to assign it to. Okay.
+
+61
+00:09:17,240 --> 00:09:23,159
+Okay.
+
+62
+00:09:24,440 --> 00:09:29,960
+Himanshu Sushman here. When you let's assume we are having five to six comments with
+
+63
+00:09:29,960 --> 00:09:37,639
+where we need edits. Okay. And here you have shown study patients efficacy and safety evaluation
+
+64
+00:09:37,639 --> 00:09:46,039
+one commenting each. But when we regenerate and if I am satisfied, we are satisfied with
+
+65
+00:09:46,039 --> 00:09:54,039
+three comments out of six. But three other comments needs rewriting. Then also do I need to regenerate
+
+66
+00:09:54,039 --> 00:09:59,879
+or how the comments which are which I am satisfied with will be retained or will
+
+67
+00:10:00,000 --> 00:10:01,639
+those be also regenerated?
+
+68
+00:10:03,139 --> 00:10:05,799
+So you can select specific components at this point of time.
+
+69
+00:10:05,799 --> 00:10:10,139
+We were, you know, testing it out or we were throwing specific content or we
+
+70
+00:10:10,139 --> 00:10:13,779
+were throwing, see, we were accepting those comments.
+
+71
+00:10:13,820 --> 00:10:18,120
+But if you're looking at, hey, there is a possibility that I might accept a few
+
+72
+00:10:18,120 --> 00:10:22,759
+com regenerated sections and I might reject a few regenerated sections.
+
+73
+00:10:23,080 --> 00:10:27,700
+We'll take it into it that you can have the capability to accept certain
+
+74
+00:10:27,700 --> 00:10:29,740
+solutions or reject certain solutions.
+
+75
+00:10:30,960 --> 00:10:34,720
+So currently, what is the feature which is available for us now?
+
+76
+00:10:35,000 --> 00:10:39,240
+So currently you either accept all of the changes or you reject all of the changes.
+
+77
+00:10:40,519 --> 00:10:41,679
+Oh, okay.
+
+78
+00:10:41,759 --> 00:10:44,960
+So if we, even if we are satisfied with certain comments, we can't
+
+79
+00:10:46,299 --> 00:10:46,960
+accept those.
+
+80
+00:10:46,960 --> 00:10:51,360
+For specific section, for specific section, this is one thing that we did not think of.
+
+81
+00:10:52,039 --> 00:10:52,519
+Okay.
+
+82
+00:10:52,960 --> 00:10:56,759
+Once you have had that, yeah, then we'll certainly make it in.
+
+83
+00:10:58,240 --> 00:10:58,919
+Okay.
+
+84
+00:11:07,240 --> 00:11:07,960
+Any other thoughts?
+
+85
+00:11:08,080 --> 00:11:11,879
+Sushma, you can share your thoughts with the three as well about what you thought,
+
+86
+00:11:12,480 --> 00:11:19,919
+whether the generated content was as per what you were looking for and whether it
+
+87
+00:11:19,919 --> 00:11:21,200
+was able to actually help you out.
+
+88
+00:11:22,200 --> 00:11:25,919
+Yeah, it is, it is captioned good, good data.
+
+89
+00:11:26,539 --> 00:11:28,419
+The requirements are getting captured.
+
+90
+00:11:28,419 --> 00:11:33,700
+However, as we were having it in the testing phase, yeah, in fact, we got hands on
+
+91
+00:11:33,700 --> 00:11:34,980
+exposure with this one.
+
+92
+00:11:35,019 --> 00:11:39,860
+That's where we tried to run the tool using the publicly available data.
+
+93
+00:11:40,259 --> 00:11:46,100
+And some of the sections we were unable to generate, the text was not getting
+
+94
+00:11:46,100 --> 00:11:47,180
+captured at all.
+
+95
+00:11:47,620 --> 00:11:54,460
+So again, it seems Pratham and Himanshu worked in the back end and did some, I
+
+96
+00:11:54,480 --> 00:12:01,480
+don't know what they did, but did some back and forth which helped to capture the details.
+
+97
+00:12:01,600 --> 00:12:06,240
+But that revised data, we have not checked it in detail because we were in rush of
+
+98
+00:12:06,360 --> 00:12:10,799
+submission documents again, but it is capturing details majorly.
+
+99
+00:12:11,559 --> 00:12:19,319
+We can refine it further because that is just a testing phase type of thing where
+
+100
+00:12:19,319 --> 00:12:25,220
+we checked with one publicly available data and that is just one CSR which we tested,
+
+101
+00:12:25,220 --> 00:12:26,059
+not more.
+
+102
+00:12:26,220 --> 00:12:32,340
+So we don't know what, how are the, how the tool works, but we are confident.
+
+103
+00:12:33,220 --> 00:12:36,940
+Yeah, we are confident with the tool and it is easy tool.
+
+104
+00:12:37,340 --> 00:12:39,980
+Frankly saying, this is easy to work on.
+
+105
+00:12:40,720 --> 00:12:48,200
+Being said that Himanshu has, we explored only limited number of documents.
+
+106
+00:12:48,799 --> 00:12:53,960
+So that is where we want to explore it further and maybe refinement if we go further.
+
+107
+00:12:53,960 --> 00:13:00,879
+And however, we were, as I told earlier, I told us to Himanshu and Pratham also.
+
+108
+00:13:01,399 --> 00:13:07,759
+If we take this tool, is there a scope to extend it to other modules and other
+
+109
+00:13:07,779 --> 00:13:12,579
+modules and also for a generic CSR.
+
+110
+00:13:12,579 --> 00:13:15,980
+Here we are having a generic study at team as well.
+
+111
+00:13:15,980 --> 00:13:20,379
+So can we extend that as well is the question which I have.
+
+112
+00:13:22,819 --> 00:13:27,659
+So that majority of us will be benefited with this tool.
+
+113
+00:13:28,220 --> 00:13:31,220
+So this is also one of the options which I am looking for.
+
+114
+00:13:31,220 --> 00:13:35,279
+Sorry, bad throat.
+
+115
+00:13:35,279 --> 00:13:36,440
+All these for that.
+
+116
+00:13:36,440 --> 00:13:39,240
+I'm just having a little bit of a sore throat.
+
+117
+00:13:42,840 --> 00:13:43,340
+Yeah.
+
+118
+00:13:43,340 --> 00:13:46,639
+So you're talking about generics CSR, right?
+
+119
+00:13:46,639 --> 00:13:48,639
+Yeah, that should be doable.
+
+120
+00:13:50,639 --> 00:13:52,240
+Take care of your time, Himanshu.
+
+121
+00:13:54,740 --> 00:13:55,240
+I don't know.
+
+122
+00:13:55,240 --> 00:13:56,240
+I mean, I don't know.
+
+123
+00:13:56,240 --> 00:13:57,240
+I mean, I don't know.
+
+124
+00:13:57,240 --> 00:13:58,240
+I mean, I don't know.
+
+125
+00:13:58,240 --> 00:13:59,240
+I mean, I don't know.
+
+126
+00:13:59,240 --> 00:14:00,240
+I mean, I don't know.
+
+127
+00:14:00,259 --> 00:14:01,259
+I don't know.
+
+128
+00:14:01,259 --> 00:14:05,259
+I mean, daily care is not exactly the most cleanest here.
+
+129
+00:14:05,259 --> 00:14:07,259
+So you can blame it a little bit on that.
+
+130
+00:14:07,259 --> 00:14:13,259
+And I'm not a very, I'm not a person who's able to handle cold very well.
+
+131
+00:14:13,259 --> 00:14:14,259
+Okay.
+
+132
+00:14:14,259 --> 00:14:18,259
+So that's why I'm wearing multiple layers, but I still got cold.
+
+133
+00:14:19,259 --> 00:14:20,259
+All right.
+
+134
+00:14:20,259 --> 00:14:24,259
+So, Himanshu, the question here is, generic CSR is one part.
+
+135
+00:14:24,259 --> 00:14:25,259
+Okay.
+
+136
+00:14:25,279 --> 00:14:32,279
+And how flexible is this tool to expand this for other type of documents?
+
+137
+00:14:32,279 --> 00:14:33,279
+Is that possible here?
+
+138
+00:14:33,279 --> 00:14:39,279
+Or this tool is specific to CSR, maybe it's biosimilars or generics, irrespective of
+
+139
+00:14:39,279 --> 00:14:41,279
+that, this is specific to CSRs?
+
+140
+00:14:41,279 --> 00:14:47,279
+Or do you have any other thought of expanding this for other type of documents also?
+
+141
+00:14:48,279 --> 00:14:53,279
+So, put with the thought process to have it for the entire ECTD module.
+
+142
+00:14:54,279 --> 00:14:57,279
+But different components have different requirements.
+
+143
+00:14:57,279 --> 00:15:01,279
+For example, for CTP, you'll be looking at ICH, ICHM 11.
+
+144
+00:15:05,279 --> 00:15:11,279
+So, if you can indulge me for a good minute over here, we have built out a couple of
+
+145
+00:15:13,279 --> 00:15:18,279
+pieces for that as well, safety narratives, CTPs, ICF, evaluation.
+
+146
+00:15:19,279 --> 00:15:23,279
+So, we have built out a couple of things, but again, it depends on which one is the
+
+147
+00:15:23,279 --> 00:15:25,279
+biggest priority for you.
+
+148
+00:15:25,279 --> 00:15:29,279
+So, if you're looking at CSRs, the primary one, hey, let's start off with CSRs.
+
+149
+00:15:29,279 --> 00:15:33,279
+If you're looking at the biggest priority with CTP, we'll start off with CTP.
+
+150
+00:15:33,279 --> 00:15:39,279
+Because this, the one that you are seeing right now, this is specifically for CSR writing.
+
+151
+00:15:39,279 --> 00:15:44,279
+Agents have to be pulled out from this one, or different agents have to be triggered for
+
+152
+00:15:44,279 --> 00:15:45,279
+different reports.
+
+153
+00:15:45,279 --> 00:15:50,279
+They have different requirements, they have different agents that have been started.
+
+154
+00:15:53,279 --> 00:15:54,279
+Okay, got it.
+
+155
+00:15:54,279 --> 00:16:00,279
+And how much time will it take once we give a requirement on what all things that we need
+
+156
+00:16:00,279 --> 00:16:03,279
+in the ECTD in certain sections?
+
+157
+00:16:03,279 --> 00:16:06,279
+How much time will it take to build those for us?
+
+158
+00:16:06,279 --> 00:16:11,279
+The first one I'm estimating would take, for example, once we come into an environment,
+
+159
+00:16:11,279 --> 00:16:15,279
+there would be certain requirement for integrating it with your existing platforms.
+
+160
+00:16:15,279 --> 00:16:19,279
+For example, you might be using Viewer Vault, SAS, and you might have certain requirement
+
+161
+00:16:19,279 --> 00:16:22,279
+of, hey, I want to use this particular way of working.
+
+162
+00:16:22,279 --> 00:16:25,279
+So, that would push up the timeline.
+
+163
+00:16:25,279 --> 00:16:30,279
+So, for the initial phase, I'm looking at phase one, where we're looking at single piece
+
+164
+00:16:30,279 --> 00:16:34,279
+deployment for maybe CSR if we take it as an example.
+
+165
+00:16:34,279 --> 00:16:37,279
+So, that would require me roughly about two months of time.
+
+166
+00:16:37,279 --> 00:16:42,279
+For each subsequent one, it will depend on the complexity of what we are creating.
+
+167
+00:16:42,279 --> 00:16:49,279
+For example, for CTPs, we might be looking at a shorter timeframe of four to six weeks
+
+168
+00:16:49,279 --> 00:16:53,279
+for some or for consent forms.
+
+169
+00:16:53,279 --> 00:16:57,279
+We might be looking at shorter timeframes, but for pieces which are a little bit more
+
+170
+00:16:57,279 --> 00:17:04,279
+complex, for example, for example, we might be looking at six weeks rather than four weeks.
+
+171
+00:17:05,279 --> 00:17:08,279
+Okay, all right.
+
+172
+00:17:08,279 --> 00:17:12,279
+Got it.
+
+173
+00:17:12,279 --> 00:17:17,279
+I don't, and how, what are your plans on hosting this?
+
+174
+00:17:17,279 --> 00:17:24,279
+So, you will be able to deploy this in our environment or this will be in your environment
+
+175
+00:17:24,279 --> 00:17:26,279
+and you will allow us to access it.
+
+176
+00:17:26,279 --> 00:17:29,279
+What is your plan from the hosting perspective?
+
+177
+00:17:29,279 --> 00:17:36,279
+So, as I mentioned previously, this entire platform will be, okay, we might not have
+
+178
+00:17:36,279 --> 00:17:40,279
+had this conversation, this entire platform will be built in your environment.
+
+179
+00:17:40,279 --> 00:17:47,279
+So, the current version that you see, I will be allowed to sell this current version to
+
+180
+00:17:47,279 --> 00:17:54,279
+other people, but once the platform has been brought into your environment, nothing will
+
+181
+00:17:54,279 --> 00:17:56,279
+ever move out of that environment.
+
+182
+00:17:56,279 --> 00:17:57,279
+Okay.
+
+183
+00:17:57,279 --> 00:18:03,279
+All of the customizations, all of the platform specific changes that will happen will happen
+
+184
+00:18:03,279 --> 00:18:07,279
+in your environment and they would be specific for Biocon in particular.
+
+185
+00:18:07,279 --> 00:18:10,279
+They would not be taken forward to any other customer.
+
+186
+00:18:10,279 --> 00:18:11,279
+Okay.
+
+187
+00:18:11,279 --> 00:18:13,279
+Got it.
+
+188
+00:18:13,279 --> 00:18:15,279
+Does it make sense?
+
+189
+00:18:15,279 --> 00:18:21,279
+So, the current version is something that I would be allowed to sell, but I would not
+
+190
+00:18:21,279 --> 00:18:26,279
+take, and I'll deploy the entire piece into your environment so that nothing ever will
+
+191
+00:18:26,279 --> 00:18:29,279
+leave out of your safety net.
+
+192
+00:18:29,279 --> 00:18:33,279
+I'll provide you with the list of information about the hardware requirements that I'm looking
+
+193
+00:18:33,279 --> 00:18:36,279
+at, but I will need a little bit of information from your site.
+
+194
+00:18:36,279 --> 00:18:42,279
+How many users are you looking to have on a daily basis and the other details?
+
+195
+00:18:42,279 --> 00:18:44,279
+Sure, Himanshu.
+
+196
+00:18:44,279 --> 00:18:45,279
+We will get back to you.
+
+197
+00:18:45,279 --> 00:18:47,279
+You send us your questionnaires.
+
+198
+00:18:47,279 --> 00:18:49,279
+We will get back to you.
+
+199
+00:18:50,279 --> 00:18:58,279
+Parallely, we are also trying to evaluate some other options also, which has all the
+
+200
+00:18:58,279 --> 00:19:00,279
+features and all.
+
+201
+00:19:00,279 --> 00:19:05,279
+So, happy to share the information that is required that you are looking for.
+
+202
+00:19:05,279 --> 00:19:08,279
+And then we'll see how to take it forward.
+
+203
+00:19:08,279 --> 00:19:09,279
+Sure.
+
+204
+00:19:09,279 --> 00:19:13,279
+So, again, let me know what else is needed from my site and I'll be happy to share it
+
+205
+00:19:13,279 --> 00:19:14,279
+forward.
+
+206
+00:19:14,279 --> 00:19:18,279
+As per the hardware requirements, the things that I'm looking at are, for example, how many
+
+207
+00:19:18,279 --> 00:19:23,279
+users are you looking to have used this on a daily basis and what is the sort of workload
+
+208
+00:19:23,279 --> 00:19:25,279
+that you'll be deploying on it?
+
+209
+00:19:25,279 --> 00:19:32,279
+Will the same hardware be used for multiple different pieces of the ECDD module or would
+
+210
+00:19:32,279 --> 00:19:38,279
+this be used for only CSR generation or would this also be used for CTPs, ICF and clinical
+
+211
+00:19:38,279 --> 00:19:40,279
+summaries and other details?
+
+212
+00:19:40,279 --> 00:19:45,279
+Okay, got it.
+
+213
+00:19:45,279 --> 00:19:47,279
+So, what is it on your mind if you're comfortable sharing that?
+
+214
+00:19:47,279 --> 00:19:54,279
+Yeah, yeah, I mean your questions right now we are looking for entire ECDD module, okay?
+
+215
+00:19:54,279 --> 00:19:59,279
+So, wherever we'll be able to use the tool, our target is entire ECDD modules.
+
+216
+00:20:00,000 --> 00:20:02,759
+bringing in all the ECTD, all the sections of it,
+
+217
+00:20:02,759 --> 00:20:05,519
+whatever is required, majority of the sections,
+
+218
+00:20:05,519 --> 00:20:06,960
+wherever we can automate it,
+
+219
+00:20:06,960 --> 00:20:08,720
+we are planning to build all of those things
+
+220
+00:20:08,720 --> 00:20:10,839
+that is our target right now, okay?
+
+221
+00:20:10,839 --> 00:20:13,400
+So whether we will be able to enable everything
+
+222
+00:20:13,400 --> 00:20:16,400
+at one shot or we'll take it step by step,
+
+223
+00:20:16,400 --> 00:20:18,880
+like we'll start with whatever is available,
+
+224
+00:20:18,880 --> 00:20:20,640
+like CSR and these things,
+
+225
+00:20:20,640 --> 00:20:23,839
+and then get into a bigger one is something
+
+226
+00:20:23,839 --> 00:20:27,680
+that we need to think how we are going to enable it.
+
+227
+00:20:27,680 --> 00:20:29,119
+But definitely as a target,
+
+228
+00:20:29,119 --> 00:20:31,799
+we are looking for the entire ECTD module automation.
+
+229
+00:20:32,680 --> 00:20:33,960
+Okay.
+
+230
+00:20:33,960 --> 00:20:36,039
+So I'll tell you the reason why I'm not using
+
+231
+00:20:36,039 --> 00:20:38,880
+or reusing the same agents that I've created for CSR.
+
+232
+00:20:38,880 --> 00:20:42,200
+The simple reason being CSR agents have been curated
+
+233
+00:20:42,200 --> 00:20:45,119
+to address the clinical study report requirements.
+
+234
+00:20:45,119 --> 00:20:48,240
+They have been curated to pull out the information
+
+235
+00:20:48,240 --> 00:20:50,119
+from in certain specific manner
+
+236
+00:20:50,119 --> 00:20:53,039
+and ensure that it is compliant with the ICH module
+
+237
+00:20:53,039 --> 00:20:56,079
+or it is ICH E3 compliant.
+
+238
+00:20:56,079 --> 00:20:58,920
+For CTPs, we are looking at completely separate
+
+239
+00:20:58,920 --> 00:21:02,119
+set of agents that would be used to create that.
+
+240
+00:21:02,119 --> 00:21:03,440
+Of course, what we had to do was,
+
+241
+00:21:03,440 --> 00:21:05,440
+or the information that we had was,
+
+242
+00:21:05,440 --> 00:21:09,519
+you also need to go to whatclinicaltrial.gov.
+
+243
+00:21:09,519 --> 00:21:12,359
+You also need to go to the Indian website.
+
+244
+00:21:12,359 --> 00:21:14,240
+You also need to ensure that it is connected
+
+245
+00:21:14,240 --> 00:21:17,319
+to the EMA website and you need to go through
+
+246
+00:21:17,319 --> 00:21:21,319
+their repositories for similar drugs
+
+247
+00:21:21,319 --> 00:21:24,680
+and then use that information to generate a snippet
+
+248
+00:21:24,680 --> 00:21:26,920
+that, hey, this is what the,
+
+249
+00:21:26,920 --> 00:21:30,519
+these are the different existing trials I've found out
+
+250
+00:21:30,519 --> 00:21:32,920
+and is it, select which ones you want
+
+251
+00:21:32,920 --> 00:21:35,519
+or you believe are right and then proceed forward.
+
+252
+00:21:35,519 --> 00:21:38,519
+So CTPs was an entirely different beast altogether.
+
+253
+00:21:38,519 --> 00:21:42,480
+It required a completely different viewpoint into it.
+
+254
+00:21:42,480 --> 00:21:43,960
+So that's why we are not using this
+
+255
+00:21:43,960 --> 00:21:45,559
+or reusing the same agents,
+
+256
+00:21:45,559 --> 00:21:48,319
+but wherever possible, we'll try to use similar agents
+
+257
+00:21:48,319 --> 00:21:50,559
+so that we can cut down on the time required.
+
+258
+00:21:51,720 --> 00:21:53,599
+Sure, got it.
+
+259
+00:21:54,599 --> 00:21:56,599
+So if you could share this detail,
+
+260
+00:21:56,599 --> 00:21:59,000
+how many users you're looking to have
+
+261
+00:21:59,000 --> 00:22:02,599
+and since we are looking at the entire ACTD,
+
+262
+00:22:02,599 --> 00:22:05,200
+then I'll share forward a little bit of hardware details.
+
+263
+00:22:06,200 --> 00:22:07,599
+Okay, okay.
+
+264
+00:22:07,599 --> 00:22:12,400
+And is the cost dependent on the number of users
+
+265
+00:22:12,400 --> 00:22:15,400
+or the number of documents that we generate?
+
+266
+00:22:16,799 --> 00:22:18,200
+Not on either one of them.
+
+267
+00:22:18,200 --> 00:22:21,599
+Okay, so it just be deployed in our thing
+
+268
+00:22:21,599 --> 00:22:25,000
+and how does your costing model works here?
+
+269
+00:22:25,799 --> 00:22:28,799
+So I'll be primarily involved in the customization piece.
+
+270
+00:22:29,400 --> 00:22:30,400
+Okay.
+
+271
+00:22:30,400 --> 00:22:32,200
+For example, for this particular piece.
+
+272
+00:22:32,200 --> 00:22:34,599
+The enablement, the implementation part.
+
+273
+00:22:34,599 --> 00:22:35,599
+Implementation part.
+
+274
+00:22:35,599 --> 00:22:36,599
+That's it.
+
+275
+00:22:37,599 --> 00:22:40,799
+Okay, so first of all, since it is in our environment,
+
+276
+00:22:40,799 --> 00:22:46,400
+then the runtime cost is our headache of the AI usage
+
+277
+00:22:46,400 --> 00:22:48,599
+and everything is our part
+
+278
+00:22:48,599 --> 00:22:50,799
+and that is a separate cost altogether.
+
+279
+00:22:50,799 --> 00:22:53,799
+So for you, it is the enablement cost mainly.
+
+280
+00:22:54,799 --> 00:22:56,400
+Implementation cost, yeah.
+
+281
+00:22:56,400 --> 00:22:57,599
+Okay, got it.
+
+282
+00:22:57,599 --> 00:23:01,400
+And then it would be AMC that might be or that you might,
+
+283
+00:23:01,400 --> 00:23:02,799
+Pratham, you're saying something.
+
+284
+00:23:04,799 --> 00:23:10,799
+The AMC if you require it and what else would be there?
+
+285
+00:23:10,799 --> 00:23:12,799
+No, I don't think there should be anything else.
+
+286
+00:23:14,200 --> 00:23:15,799
+So once it is in your environment,
+
+287
+00:23:15,799 --> 00:23:21,599
+then you're obviously free to manage it however you want,
+
+288
+00:23:21,599 --> 00:23:24,799
+generate however, on board as many users as you want,
+
+289
+00:23:24,799 --> 00:23:26,799
+generate as many documents as you want.
+
+290
+00:23:26,799 --> 00:23:29,200
+So that is not something that I'm limiting you on.
+
+291
+00:23:29,799 --> 00:23:30,799
+Got it.
+
+292
+00:23:30,799 --> 00:23:31,799
+Got it.
+
+293
+00:23:32,799 --> 00:23:37,200
+But there might be certain limitations in terms of how you're planning to use it.
+
+294
+00:23:39,200 --> 00:23:40,799
+If I'll give you one example.
+
+295
+00:23:41,799 --> 00:23:47,799
+Let me share my screen because I believe I'll be able to walk you through it a little bit better.
+
+296
+00:23:47,799 --> 00:23:48,799
+Is my screen visible?
+
+297
+00:23:52,799 --> 00:23:53,799
+Yeah.
+
+298
+00:23:53,799 --> 00:23:54,799
+Yeah.
+
+299
+00:23:54,799 --> 00:23:59,799
+Say both of us have access to this environment, myself and Pratham,
+
+300
+00:23:59,799 --> 00:24:01,799
+we both have access to this environment.
+
+301
+00:24:01,799 --> 00:24:04,799
+I started generating a CSR.
+
+302
+00:24:05,799 --> 00:24:11,799
+Now, once I click on this, it depends on this hardware that is provisioned for it.
+
+303
+00:24:11,799 --> 00:24:13,799
+So if you go forward with a very big machine,
+
+304
+00:24:13,799 --> 00:24:16,799
+then obviously multiple users can generate it simultaneously.
+
+305
+00:24:16,799 --> 00:24:19,799
+If you want that, I can propose that as a hardware.
+
+306
+00:24:19,799 --> 00:24:23,799
+The other option is, the other option would be,
+
+307
+00:24:23,799 --> 00:24:27,799
+as it is a CSR would be generated within one and a half hour.
+
+308
+00:24:29,799 --> 00:24:31,799
+So let's put a pipe on it.
+
+309
+00:24:31,799 --> 00:24:38,799
+So, you know, a workflow manner that once a CSR has been generated by Himanshu,
+
+310
+00:24:38,799 --> 00:24:44,799
+once that generation is completed, then Pratham CSR generation can take place.
+
+311
+00:24:46,799 --> 00:24:51,799
+So let's make a line for it that would help you save on the hardware cost.
+
+312
+00:24:51,799 --> 00:24:58,799
+Otherwise, if you want, I can propose a bigger machine so that you can have all of them generating at the same time.
+
+313
+00:24:59,799 --> 00:25:03,799
+And if one person has started generating it,
+
+314
+00:25:03,799 --> 00:25:07,799
+and will the other person be able to look into it parallely,
+
+315
+00:25:07,799 --> 00:25:11,799
+and if one person is editing and reviewing and making changes,
+
+316
+00:25:11,799 --> 00:25:16,799
+will the other person also be able to see to it simultaneously,
+
+317
+00:25:16,799 --> 00:25:20,799
+or the other person has to wait until one person completes all the activities?
+
+318
+00:25:22,799 --> 00:25:25,799
+Can this be a parallel activity?
+
+319
+00:25:25,799 --> 00:25:27,799
+This would be a parallel activity.
+
+320
+00:25:28,799 --> 00:25:29,799
+Okay.
+
+321
+00:25:29,799 --> 00:25:34,799
+So even the editing also, they'll be able to see the regeneration part, whatever happens,
+
+322
+00:25:34,799 --> 00:25:38,799
+before the next version and the comparison, whatever happens.
+
+323
+00:25:38,799 --> 00:25:43,799
+So all those things also can be visible to all the people who are trying to access this.
+
+324
+00:25:43,799 --> 00:25:46,799
+That depends. Do you want to make it accessible?
+
+325
+00:25:48,799 --> 00:25:52,799
+In some cases, because multiple people will be working on the same thing.
+
+326
+00:25:52,799 --> 00:25:57,799
+For example, Jyoti and Sushma both might need to work in the same document,
+
+327
+00:25:57,799 --> 00:26:00,799
+and they both want to know what is the other person making,
+
+328
+00:26:00,799 --> 00:26:02,799
+changes that the other person is making.
+
+329
+00:26:02,799 --> 00:26:07,799
+And accordingly, the other person can plan the activities.
+
+330
+00:26:07,799 --> 00:26:11,799
+So that functionality is available here,
+
+331
+00:26:11,799 --> 00:26:16,799
+or Jyoti has to complete everything and then hand it over to Sushma for the rest of the other activities.
+
+332
+00:26:16,799 --> 00:26:21,799
+As of right now, Jyoti and Sushma both will be able to view it.
+
+333
+00:26:21,799 --> 00:26:28,799
+But if you foresee that, hey, I do not want to let the other person view it until and unless I've made a submission.
+
+334
+00:26:28,799 --> 00:26:30,799
+We can have that in place.
+
+335
+00:26:30,799 --> 00:26:31,799
+Okay.
+
+336
+00:26:31,799 --> 00:26:32,799
+The roles.
+
+337
+00:26:32,799 --> 00:26:33,799
+Yeah.
+
+338
+00:26:33,799 --> 00:26:35,799
+The permissions can be controlled.
+
+339
+00:26:35,799 --> 00:26:37,799
+Permissions can be controlled.
+
+340
+00:26:37,799 --> 00:26:39,799
+Got it.
+
+341
+00:26:39,799 --> 00:26:45,799
+But as of right now, both will be able to view what the other person is working on.
+
+342
+00:26:46,799 --> 00:26:53,799
+And the other piece that you asked about the generation piece and the simultaneous work,
+
+343
+00:26:53,799 --> 00:26:55,799
+it will not be impacted.
+
+344
+00:26:55,799 --> 00:27:00,799
+Only generation will not be possible at that point.
+
+345
+00:27:00,799 --> 00:27:04,799
+So what I mean by generation is that one and a half hour window that I've told you.
+
+346
+00:27:04,799 --> 00:27:09,799
+Because as it is, you might not be generating so many CSR simultaneously,
+
+347
+00:27:09,799 --> 00:27:14,799
+or if you might not be all the generating a CSR at one point of time.
+
+348
+00:27:14,799 --> 00:27:17,799
+For example, I might start a CSR today.
+
+349
+00:27:17,799 --> 00:27:19,799
+Sushma might start a CSR tomorrow.
+
+350
+00:27:19,799 --> 00:27:22,799
+Jyoti might start a CSR day after tomorrow.
+
+351
+00:27:22,799 --> 00:27:27,799
+So you would not all get CSR generation on day one.
+
+352
+00:27:27,799 --> 00:27:29,799
+That is a highly unlikely event.
+
+353
+00:27:29,799 --> 00:27:33,799
+And so that is only one thing that I'm putting forward.
+
+354
+00:27:33,799 --> 00:27:36,799
+Other than that, if you want this to be also simultaneous,
+
+355
+00:27:36,799 --> 00:27:39,799
+I can make a hardware size for a bigger machine,
+
+356
+00:27:39,799 --> 00:27:41,799
+but I'll just end up running more cost for you.
+
+357
+00:27:41,799 --> 00:27:42,799
+Got it.
+
+358
+00:27:42,799 --> 00:27:45,799
+You will not use such a big machine for all of it.
+
+359
+00:27:45,799 --> 00:27:48,799
+You will not be utilizing that big machine for all the time.
+
+360
+00:27:48,799 --> 00:27:51,799
+So that's what makes sense for the hardware sizing.
+
+361
+00:27:51,799 --> 00:27:53,799
+That's why we are making that proposal.
+
+362
+00:27:53,799 --> 00:27:56,799
+If you want, hey, I want all of them to be able to generate.
+
+363
+00:27:56,799 --> 00:27:58,799
+I don't want to even waste one and a half hours.
+
+364
+00:27:58,799 --> 00:28:04,799
+Will that be a drastic change in hardware for multiple people generating it?
+
+365
+00:28:04,799 --> 00:28:06,799
+And when you say there will be drastic change,
+
+366
+00:28:06,799 --> 00:28:09,799
+which component of the hardware, like the processors,
+
+367
+00:28:09,799 --> 00:28:12,799
+we may have to change or something else.
+
+368
+00:28:12,799 --> 00:28:14,799
+Ram size will be.
+
+369
+00:28:14,799 --> 00:28:19,799
+And what is the standard that you suggest here?
+
+370
+00:28:19,799 --> 00:28:23,799
+So for CSR, I'll tell you the machine that I'm using right now.
+
+371
+00:28:23,799 --> 00:28:26,799
+I'm able to generate it using a 16 GB.
+
+372
+00:28:26,799 --> 00:28:28,799
+Ram is 16 GB.
+
+373
+00:28:28,799 --> 00:28:33,799
+And LLM, we're powering it up by, I believe,
+
+374
+00:28:33,799 --> 00:28:35,799
+it is either Gemini or Claude.
+
+375
+00:28:35,799 --> 00:28:41,799
+And, but I've baked it for making it LLM agnostic.
+
+376
+00:28:41,799 --> 00:28:43,799
+So any LLM can be plugged in.
+
+377
+00:28:43,799 --> 00:28:46,799
+I can even go forward with what is it?
+
+378
+00:28:46,799 --> 00:28:48,799
+Open AI.
+
+379
+00:28:48,799 --> 00:28:52,799
+And as of right now, the CPU is a little bit beefy machine,
+
+380
+00:28:52,799 --> 00:28:56,799
+as well as I'm using a 16 GB RAM machine.
+
+381
+00:28:56,799 --> 00:28:58,799
+Okay.
+
+382
+00:28:58,799 --> 00:29:02,799
+So that would be able to comfortably address about five to 10 users.
+
+383
+00:29:02,799 --> 00:29:04,799
+And even that,
+
+384
+00:29:04,799 --> 00:29:08,799
+At a time, five to 10 simultaneous users.
+
+385
+00:29:08,799 --> 00:29:11,799
+Yeah, I tested it all with five to 10.
+
+386
+00:29:11,799 --> 00:29:13,799
+So I tested it with eight individuals.
+
+387
+00:29:13,799 --> 00:29:17,799
+So I did not see any issues while working on it simultaneously.
+
+388
+00:29:17,799 --> 00:29:18,799
+Okay.
+
+389
+00:29:18,799 --> 00:29:19,799
+Okay.
+
+390
+00:29:19,799 --> 00:29:20,799
+Got it.
+
+391
+00:29:20,799 --> 00:29:21,799
+Got it.
+
+392
+00:29:21,799 --> 00:29:24,799
+So if you throw maybe 50 users at it,
+
+393
+00:29:24,799 --> 00:29:27,799
+it should still not have any issues.
+
+394
+00:29:28,799 --> 00:29:33,799
+It's just that the generating piece is one thing that I'm advising against.
+
+395
+00:29:33,799 --> 00:29:36,799
+Otherwise, if you want, go forward with double memory,
+
+396
+00:29:36,799 --> 00:29:41,799
+I'll go forward with double memory, but it will not serve you any real purpose.
+
+397
+00:29:41,799 --> 00:29:43,799
+Okay.
+
+398
+00:29:46,799 --> 00:29:47,799
+Okay.
+
+399
+00:29:47,799 --> 00:29:50,799
+So what do you advise would be the next set of steps?
+
+400
+00:29:50,799 --> 00:29:52,799
+And how do we should take it forward?
+
+401
+00:29:52,799 --> 00:29:54,799
+What do you see?
+
+402
+00:29:54,799 --> 00:29:59,799
+I see you have already given this link to Jyoti and Sushma.
+
+403
+00:30:00,000 --> 00:30:07,000
+and I would like them to try it out for a few more documents and see how it looks.
+
+404
+00:30:07,000 --> 00:30:12,000
+And I would wait for their feedback also and post that,
+
+405
+00:30:12,000 --> 00:30:17,000
+I will let you know if they want to do some POC for other type of documents also,
+
+406
+00:30:17,000 --> 00:30:19,000
+we'll come back to you.
+
+407
+00:30:19,000 --> 00:30:24,000
+So give us some time now that their critical work is completed,
+
+408
+00:30:24,000 --> 00:30:31,000
+let them look into the tool for a week and then we'll get back to you how to proceed with this.
+
+409
+00:30:31,000 --> 00:30:36,000
+Meanwhile, if you want to ask any more questions, you can just drop a mail to me,
+
+410
+00:30:36,000 --> 00:30:40,000
+we will try to get that questions addressed.
+
+411
+00:30:40,000 --> 00:30:43,000
+Sure, we do that.
+
+412
+00:30:43,000 --> 00:30:51,000
+We are not having access to tool now Prithvi, we were having only for that particular period where we used data.
+
+413
+00:30:52,000 --> 00:30:58,000
+Okay, is it possible, Iman, to enable the access again?
+
+414
+00:30:58,000 --> 00:31:02,000
+Let me check and get back to you for that.
+
+415
+00:31:02,000 --> 00:31:07,000
+Sure, sure. I know it's a cost for you also.
+
+416
+00:31:07,000 --> 00:31:12,000
+What would be the duration I need to have that, how many CSRs do you want to really look at?
+
+417
+00:31:12,000 --> 00:31:20,000
+Because each CSR would be adding up for me and machine running cost would be adding up for me, so I just need to understand that.
+
+418
+00:31:20,000 --> 00:31:25,000
+Let me talk to them and I'll come back to you, Himanshu.
+
+419
+00:31:25,000 --> 00:31:27,000
+Sure.
+
+420
+00:31:27,000 --> 00:31:29,000
+Cool, works on me.
+
+421
+00:31:29,000 --> 00:31:33,000
+So you can let me know and I'll plan it out accordingly.
+
+422
+00:31:33,000 --> 00:31:35,000
+Sure, sure.
+
+423
+00:31:35,000 --> 00:31:38,000
+And Prithvi, I needed one more assistant from your side.
+
+424
+00:31:38,000 --> 00:31:45,000
+I've been trying to reach out to Santhu, is he available or is he completely summed with work?
+
+425
+00:31:46,000 --> 00:31:50,000
+No, he's not a good time to bug him.
+
+426
+00:31:50,000 --> 00:32:02,000
+This week next week, we all are kind of occupied, but let me check with Shantanu if he has some time to talk to you for 30 minutes or so and then you can schedule a call.
+
+427
+00:32:02,000 --> 00:32:10,000
+Yeah, because he had mentioned something that he was working on and he wanted some opinions, so that's why we just need to reach out to him during our call.
+
+428
+00:32:10,000 --> 00:32:12,000
+Sure, sure.
+
+429
+00:32:12,000 --> 00:32:15,000
+Let me check with him when he's available.
+
+430
+00:32:15,000 --> 00:32:21,000
+I can see if he'll be able to provide some 30 minutes slot for you to pick it up from there.
+
+431
+00:32:21,000 --> 00:32:23,000
+Sure.
+
+432
+00:32:23,000 --> 00:32:29,000
+And if you have any other queries that you want to reach out about, you can directly put me.
+
+433
+00:32:29,000 --> 00:32:32,000
+I'll put down my number over here.
+
+434
+00:32:38,000 --> 00:32:40,000
+Sure, yeah.
+
+435
+00:32:40,000 --> 00:32:42,000
+All right.
+
+436
+00:32:42,000 --> 00:32:45,000
+Take care and do let us know how it was.
+
+437
+00:32:45,000 --> 00:32:51,000
+Sure, sure. Thank you. Thanks for this demo. We'll come back to you on this party much.
+
+438
+00:32:51,000 --> 00:32:54,000
+Thank you, Mansi. Thank you, Ketan.
+
+439
+00:32:54,000 --> 00:32:56,000
+Thank you.
+
