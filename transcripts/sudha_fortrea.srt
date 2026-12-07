@@ -1,0 +1,1688 @@
+1
+00:00:00,000 --> 00:00:09,099
+So hope you had a great weekend. I did at least I had I was having a long week in a previous
+
+2
+00:00:09,099 --> 00:00:14,099
+week was very long because of all the work. So just rested up over the entire weekend.
+
+3
+00:00:14,099 --> 00:00:17,100
+How about yourself? How was it?
+
+4
+00:00:17,100 --> 00:00:23,100
+It was good. No problem as usual. Yeah.
+
+5
+00:00:23,700 --> 00:00:26,200
+Yes, I will. I believe that went well.
+
+6
+00:00:26,200 --> 00:00:36,000
+All right. Well, here we are to a new week and well, hopefully no Monday blues and
+
+7
+00:00:36,000 --> 00:00:40,200
+good afternoon to you.
+
+8
+00:00:40,200 --> 00:00:45,700
+Should we kick things off or should we wait for somebody else from 80 minutes?
+
+9
+00:00:45,700 --> 00:00:48,200
+No, no, no, you can go ahead.
+
+10
+00:00:48,800 --> 00:00:56,000
+Just to interact with all of 15 minutes that Pratham said, if I think it works for us,
+
+11
+00:00:56,000 --> 00:01:02,600
+then probably I will involve specific members from my team who are working on this AI or
+
+12
+00:01:02,600 --> 00:01:08,800
+automation. I just want to know what the solution you have for CSR writing.
+
+13
+00:01:08,800 --> 00:01:13,200
+Got it. So why don't we go ahead in this manner?
+
+14
+00:01:13,200 --> 00:01:17,200
+Let's start off a little bit of an introduction. I'll talk a little bit about myself and the
+
+15
+00:01:17,200 --> 00:01:21,200
+firm so that you know what we are working on and then we'll jump into the solution
+
+16
+00:01:21,200 --> 00:01:24,200
+proper and of course a little bit from your side.
+
+17
+00:01:24,200 --> 00:01:27,200
+Okay, sure. Cool.
+
+18
+00:01:27,200 --> 00:01:32,200
+The amount of this site, I look after the entire partnership ecosystem over here at Short Hills.
+
+19
+00:01:32,200 --> 00:01:37,200
+I have been with the firm for more than a more than one and a half year at this point of time.
+
+20
+00:01:37,200 --> 00:01:42,200
+So primarily looking after the healthcare and the partnership side of the stuff focused on the
+
+21
+00:01:42,200 --> 00:01:49,200
+HLSPs. With me, Pratham is also part of my team.
+
+22
+00:01:49,200 --> 00:01:55,200
+So that's just very quick about myself. For the firm itself, we are an eight year old firm
+
+23
+00:01:55,200 --> 00:02:01,200
+focused on two major aspects. One is data engineering and the other one is agent tech AI.
+
+24
+00:02:01,200 --> 00:02:07,200
+So as you become more familiar with AI, you realize that you need to have a proper data layer
+
+25
+00:02:07,200 --> 00:02:13,199
+so that you can start building any sort of AI stuff on top of it or any sort of agent tech AI on top of it.
+
+26
+00:02:13,199 --> 00:02:17,199
+So that is why we have two core pillars for us, data engineering and agent tech AI.
+
+27
+00:02:17,199 --> 00:02:19,199
+Okay.
+
+28
+00:02:19,199 --> 00:02:30,199
+Cool. Well, if you could tell a little bit about yourself and then I'll kick things off with our solution.
+
+29
+00:02:30,199 --> 00:02:35,199
+So I'm Dr. Sudha Dubhiva and senior director of medical writing here in Portrea.
+
+30
+00:02:35,199 --> 00:02:41,199
+So I have around 25 years of experience in this field, clinical research and medical writing,
+
+31
+00:02:41,199 --> 00:02:45,199
+worked with different sponsors and CROs.
+
+32
+00:02:45,199 --> 00:02:54,199
+And currently with Portrea for the last 10 years, I'm managing a group of around 30 writers who are into regulatory writing,
+
+33
+00:02:54,199 --> 00:02:58,199
+that is CSR protocol writing and submission documents.
+
+34
+00:02:58,199 --> 00:03:02,199
+And some of the writers are publication writers where they write manuscript,
+
+35
+00:03:02,199 --> 00:03:09,199
+subtract posters. So would be interested in knowing what kind of writing solution you have.
+
+36
+00:03:09,199 --> 00:03:13,199
+Got it. So that's just one small thing from one small question from my end.
+
+37
+00:03:13,199 --> 00:03:19,199
+So you're looking up to the entire ECT dossier. So you're looking at modules one to five, non-trivial summaries.
+
+38
+00:03:19,199 --> 00:03:25,199
+So I just, whatever you have, for which document you have the solution currently ready,
+
+39
+00:03:25,199 --> 00:03:31,199
+probably we can adopt it in next stage for other documents, but would just like to know what solution you have.
+
+40
+00:03:31,199 --> 00:03:40,199
+Got it. All right. So in the interest of time, I'll just give you a very quick rundown of the tech I had prepared for you.
+
+41
+00:03:40,199 --> 00:03:42,199
+Okay.
+
+42
+00:03:42,199 --> 00:03:44,199
+Let me know once it's visible.
+
+43
+00:03:49,199 --> 00:03:57,199
+Sorry, the deli is getting to me a little bit. So I can see your screen. Yeah, you can go in.
+
+44
+00:03:57,199 --> 00:04:05,199
+All right. So I had prepared up a very quick short agenda for this meeting with you today.
+
+45
+00:04:05,199 --> 00:04:10,199
+So I'll give you a little bit of a company overview and then we'll jump into what we have created.
+
+46
+00:04:10,199 --> 00:04:14,199
+I'll skip over a couple of slides on the account of time that we have.
+
+47
+00:04:14,199 --> 00:04:17,199
+Sure.
+
+48
+00:04:17,199 --> 00:04:20,199
+So as I mentioned previously, we are an eight and a half year old firm.
+
+49
+00:04:20,199 --> 00:04:35,199
+We have partnered up with all of the major hyperscalers with your considering data breaks with your considering snowflake, Microsoft, AWS, Google, click, IBM, so anything and everything under the sun, which is primarily dealing in the in these two aspects of data and AI.
+
+50
+00:04:35,199 --> 00:04:43,199
+We have partnered up with them. Most recent partnership was with Claude, where we are partnered up together with Anthropics Claude.
+
+51
+00:04:43,199 --> 00:04:46,199
+Okay, great.
+
+52
+00:04:46,199 --> 00:05:01,199
+We have been working together in the healthcare field. We have our own, you know, patents that we have filed up primarily for vision modeling for a couple of other details about summarization of the entire documentation for farmer manufacturing details.
+
+53
+00:05:01,199 --> 00:05:04,199
+So we already hold a couple of other patents in this area.
+
+54
+00:05:04,199 --> 00:05:13,199
+Now, the solution that we have created, it is much more focused on addressing the ECTD dossier side of stuff.
+
+55
+00:05:13,199 --> 00:05:17,199
+So and the entire medical writing sites.
+
+56
+00:05:17,199 --> 00:05:29,199
+I'll tell you the reason why we came forward with this as a platform. What we when we initially thought of was, hey, how can we make the life of, you know, the life sciences individuals easier.
+
+57
+00:05:29,199 --> 00:05:38,199
+So we started to narrow it down to from within life sciences can we focus on medical writers and with medical writers, what is it that we can really do?
+
+58
+00:05:38,199 --> 00:05:44,199
+So we explore the existing platforms that are available. The existing platforms, what they really look like.
+
+59
+00:05:44,199 --> 00:06:00,199
+So you have word integrations. So you can select different prompts and you can maybe try out creating a, if I take an example of CSR through the entire slide, I will just click on a single prompt and it will generate an entire CSR or at least a mock shell for me.
+
+60
+00:06:00,199 --> 00:06:02,199
+And then I can fill it out.
+
+61
+00:06:02,199 --> 00:06:14,199
+Hey, maybe I like that mock shell. Maybe I'll not like that mock shell. It's not aligned with what I'm looking to provide. I'll have to work on it again. I'll have to provide a different prompt, see if it works out or not.
+
+62
+00:06:14,199 --> 00:06:21,199
+Third prompt, fourth prompt, and it takes some amount of time for the medical writer to review the document as well.
+
+63
+00:06:21,199 --> 00:06:42,199
+Because the document is their ownership. They need to ensure that this document goes through on the first trial itself. It's going to take them as it is a very long duration of time when they have to go through the TLS when they have to ensure that it is compliant with the CTPs and the other documents that are needed for the entire document creation, the dossier creation.
+
+64
+00:06:42,199 --> 00:06:57,199
+So that is what we try to focus our efforts on. How can we make it more simplified so that a medical writer can focus most of his energies on reviewing that document rather than playing around with prompts.
+
+65
+00:06:57,199 --> 00:07:05,199
+So our end goal was always that, hey, let's make the life easier for the medical writers so that they can generate CSRs within a few clicks as possible.
+
+66
+00:07:05,199 --> 00:07:16,199
+We are an AI firm. We understand how to make sure that a document that is generated, the final document that is generated is in line with the customer's expectations or with the medical writer's expectations.
+
+67
+00:07:16,199 --> 00:07:33,199
+So what I mean by that is, hey, whether you're looking at, say, biosimilars, so it will take up information from your previous repository of biosimilars and then generate a report that is more or less similar in formatting to your previously created documents.
+
+68
+00:07:33,199 --> 00:07:43,199
+If you're creating for some other things, then it would be more in line with that particular therapeutic area.
+
+69
+00:07:43,199 --> 00:07:44,199
+With me so far.
+
+70
+00:07:44,199 --> 00:07:57,199
+Yes, I just wanted to check. Do you mean with a click off button with one prompt you will be able to write the entire CSR or you need to write the prompts for each section of this.
+
+71
+00:07:57,199 --> 00:08:01,199
+So I'll, I'm on to this piece now.
+
+72
+00:08:01,199 --> 00:08:06,199
+So what will happen is how we will work together.
+
+73
+00:08:06,199 --> 00:08:09,199
+So my, I'm in services firm.
+
+74
+00:08:09,199 --> 00:08:17,199
+So what will happen is, you will give me access to the environment in which you want this particular platform to be deployed.
+
+75
+00:08:17,199 --> 00:08:20,199
+So it would be your service. It would not be my service.
+
+76
+00:08:20,199 --> 00:08:29,199
+So the entire, your entire therapeutic library would never leave your premises or your servers.
+
+77
+00:08:29,199 --> 00:08:30,199
+Okay.
+
+78
+00:08:30,199 --> 00:08:31,199
+Okay.
+
+79
+00:08:31,199 --> 00:08:36,200
+So I would be the solution that I will be showcasing to you right now.
+
+80
+00:08:36,200 --> 00:08:42,200
+This would be the entire code will be taken into your environment deployed on your server.
+
+81
+00:08:42,200 --> 00:08:51,200
+So again, the major piece for us will be major piece as in ensuring that it is customized for your requirement.
+
+82
+00:08:51,200 --> 00:08:58,200
+So that would result in all the details from integrating it with your existing DMS.
+
+83
+00:08:58,200 --> 00:09:00,200
+Maybe you're using weaver vault.
+
+84
+00:09:00,200 --> 00:09:03,200
+Maybe you're already integrated with you're using SAS.
+
+85
+00:09:03,200 --> 00:09:05,200
+We have already built out the connectors for SAS.
+
+86
+00:09:05,200 --> 00:09:07,200
+We have all would not be a trouble.
+
+87
+00:09:07,200 --> 00:09:09,200
+Maybe you're looking at one drive integration.
+
+88
+00:09:09,200 --> 00:09:15,200
+So you have a normal platforms that we already have, but maybe you have a custom DMS document management system.
+
+89
+00:09:15,200 --> 00:09:18,200
+So in that scenario, I'll have to build out the connectors.
+
+90
+00:09:18,200 --> 00:09:20,200
+Maybe you want some other customization.
+
+91
+00:09:20,200 --> 00:09:22,200
+So that is one aspect that I will need to work on.
+
+92
+00:09:22,200 --> 00:09:33,200
+Second aspect and the most primary pass aspect would be you already have a therapeutic library that you have built up the primary goal of the final document.
+
+93
+00:09:33,200 --> 00:09:51,200
+So the next item that we'll build out for you will be to ensure that the new CSRs that are created, they are in line with your previously created documents so that this entire CSR creation process for whichever therapeutic area that you target can be shortened up.
+
+94
+00:09:51,200 --> 00:10:00,200
+So instead of your writers taking say 8 to 12 weeks currently with the manual effort, this can all be reduced down to one and a half hours.
+
+95
+00:10:00,000 --> 00:10:07,000
+through the CSR agent, so we'll be deploying it in a multi-agent model.
+
+96
+00:10:07,000 --> 00:10:10,500
+This entire drafting of CSR is done in half an hour.
+
+97
+00:10:10,500 --> 00:10:15,000
+The rest of the 39 hours that are available to your medical writer in a week,
+
+98
+00:10:15,000 --> 00:10:19,000
+they can spend that entire week on reviewing that created CSR.
+
+99
+00:10:19,000 --> 00:10:24,799
+Once they are through with it, the rest of two weeks that are needed to take it to publication
+
+100
+00:10:24,799 --> 00:10:29,500
+is for getting your internal teams to review that CSR.
+
+101
+00:10:29,500 --> 00:10:34,000
+Within three weeks, you should be able to get a CSR out of the door.
+
+102
+00:10:34,000 --> 00:10:40,000
+With one hour being spent on drafting, the remaining 39 hours spent on reviewing,
+
+103
+00:10:40,000 --> 00:10:46,500
+I'll try to shorten up as well, but at least medical writer would have 39 hours,
+
+104
+00:10:46,500 --> 00:10:52,500
+and then the remaining two weeks are 80 hours for your other teams to review the CSR.
+
+105
+00:10:52,500 --> 00:10:54,000
+Okay, good.
+
+106
+00:10:54,000 --> 00:10:57,000
+That is the entire end goal.
+
+107
+00:10:57,000 --> 00:10:59,000
+Okay.
+
+108
+00:10:59,500 --> 00:11:06,000
+When we started out, we tried to throw all of the documents at an agent
+
+109
+00:11:06,000 --> 00:11:10,500
+and try to get the CSR solution to work as good as possible.
+
+110
+00:11:10,500 --> 00:11:14,500
+But what we quickly realized was it was failing, and it was failing a lot.
+
+111
+00:11:14,500 --> 00:11:17,500
+The reason for that was it used to hallucinate a lot.
+
+112
+00:11:17,500 --> 00:11:19,000
+Okay.
+
+113
+00:11:19,000 --> 00:11:24,000
+The one major issue that we saw, I don't know if you have had similar experiences as well,
+
+114
+00:11:24,000 --> 00:11:28,500
+but what we saw was TLFs, especially when you throw big TLFs,
+
+115
+00:11:28,500 --> 00:11:31,500
+5000 page, 10,000 TLFs at it.
+
+116
+00:11:31,500 --> 00:11:34,500
+It hallucinates the numbers.
+
+117
+00:11:34,500 --> 00:11:36,000
+It hallucinates figures.
+
+118
+00:11:36,000 --> 00:11:37,500
+It hallucinates.
+
+119
+00:11:37,500 --> 00:11:41,000
+It generates content which I never even supplied to it.
+
+120
+00:11:41,000 --> 00:11:44,500
+So that was one of the major issues that we faced.
+
+121
+00:11:44,500 --> 00:11:50,500
+How we overcame it by was ensuring that there is complete traceability and audibility
+
+122
+00:11:51,000 --> 00:11:56,500
+for every line item or every document line that it is generating in the final CSR document.
+
+123
+00:11:56,500 --> 00:12:03,000
+So every CSR documented line is audited and traceable to a specific document
+
+124
+00:12:03,000 --> 00:12:06,500
+that was supplied by the medical writer.
+
+125
+00:12:06,500 --> 00:12:07,500
+Okay.
+
+126
+00:12:07,500 --> 00:12:10,000
+So that is how we are ensuring traceability.
+
+127
+00:12:10,000 --> 00:12:13,000
+And we have brought down the hallucination under control.
+
+128
+00:12:13,000 --> 00:12:18,000
+Of course, there were a couple of other factors that we have taken into consideration as well.
+
+129
+00:12:18,000 --> 00:12:22,500
+I would just like to take a step back and pause for a minute over here to hear your thoughts.
+
+130
+00:12:22,500 --> 00:12:29,500
+Is this something similar that you also saw or you're also trying out a couple of other things with AI at this point?
+
+131
+00:12:29,500 --> 00:12:30,500
+Yeah.
+
+132
+00:12:30,500 --> 00:12:31,500
+Yeah.
+
+133
+00:12:31,500 --> 00:12:32,500
+Right.
+
+134
+00:12:32,500 --> 00:12:35,500
+This is a similar thing which we are trying currently.
+
+135
+00:12:35,500 --> 00:12:38,500
+I would be more interested in demo.
+
+136
+00:12:38,500 --> 00:12:40,500
+I just want to see how you can create.
+
+137
+00:12:40,500 --> 00:12:49,000
+So you have the solution ready or you want us to partner with you to help you to make that solution.
+
+138
+00:12:49,000 --> 00:12:51,000
+That part was not clear to me.
+
+139
+00:12:51,000 --> 00:12:53,000
+You already have a solution ready.
+
+140
+00:12:53,000 --> 00:12:54,000
+Yeah.
+
+141
+00:12:54,000 --> 00:12:55,000
+For CSR.
+
+142
+00:12:55,000 --> 00:12:56,000
+Yeah.
+
+143
+00:12:56,000 --> 00:12:57,000
+Okay.
+
+144
+00:12:57,000 --> 00:13:03,000
+If you have any demo, I would be interested in that demo to see how you build it.
+
+145
+00:13:03,000 --> 00:13:04,000
+Got it.
+
+146
+00:13:04,000 --> 00:13:10,000
+Pratham, would you be able to share the website link with Sudha in the chat window?
+
+147
+00:13:10,500 --> 00:13:11,500
+Okay.
+
+148
+00:13:11,500 --> 00:13:23,500
+So I'll give you a very quick, this is a very short video that we have created showcasing
+
+149
+00:13:23,500 --> 00:13:25,500
+a solution in action.
+
+150
+00:13:25,500 --> 00:13:28,500
+So there would be two things that would take place.
+
+151
+00:13:28,500 --> 00:13:31,500
+The solution that you see right now in front of you.
+
+152
+00:13:31,500 --> 00:13:37,500
+We will be deploying this in your environment and customizing it.
+
+153
+00:13:38,000 --> 00:13:42,000
+Then its utilization is entirely up to you.
+
+154
+00:13:42,000 --> 00:13:46,000
+However much you want to utilize it, that is entirely your call.
+
+155
+00:13:46,000 --> 00:13:53,000
+I will not be taking any code out from your environment, but the current iteration that I have created,
+
+156
+00:13:53,000 --> 00:13:56,000
+I will be allowed to sell it to other customers.
+
+157
+00:13:56,000 --> 00:14:02,000
+Not the custom one that would be created for you, but this version I'll be allowed to sell to other customers.
+
+158
+00:14:02,000 --> 00:14:03,000
+Okay.
+
+159
+00:14:03,000 --> 00:14:04,000
+Cool.
+
+160
+00:14:04,000 --> 00:14:08,500
+So I wanted to get this out of the way so that there is no confusion down the line.
+
+161
+00:14:08,500 --> 00:14:09,500
+Yes.
+
+162
+00:14:09,500 --> 00:14:10,500
+Cool.
+
+163
+00:14:10,500 --> 00:14:18,500
+Creating a clinical CSR development can take anywhere from 8 to 12 weeks.
+
+164
+00:14:18,500 --> 00:14:19,500
+Minutes.
+
+165
+00:14:19,500 --> 00:14:25,500
+That is where our solution helps streamlining inputs, and reduce call writing teams.
+
+166
+00:14:25,500 --> 00:14:32,500
+The user can seamlessly access the dashboard and secure login info with single sign on integration.
+
+167
+00:14:33,000 --> 00:14:34,000
+Once logged in, the dash.
+
+168
+00:14:34,000 --> 00:14:39,000
+So this sign on can be customized so that you don't have to log in again and again.
+
+169
+00:14:39,000 --> 00:14:40,000
+Okay.
+
+170
+00:14:40,000 --> 00:14:47,000
+And there is a settings page as well so as to allow different people to be added into it,
+
+171
+00:14:47,000 --> 00:14:50,000
+different people to have different sort of permissions granted to them.
+
+172
+00:14:50,000 --> 00:14:56,000
+For example, you as the chief medical writer or as the director of medical writing would have complete visibility.
+
+173
+00:14:56,000 --> 00:15:02,000
+If you want to see, for example, right now what we are looking at is a medical writer is the whole and soul owner.
+
+174
+00:15:02,500 --> 00:15:03,500
+of a document.
+
+175
+00:15:03,500 --> 00:15:08,500
+He is the only one who can make the final changes to any sort of changes to that document.
+
+176
+00:15:08,500 --> 00:15:10,500
+Nobody else is allowed to prove that.
+
+177
+00:15:10,500 --> 00:15:16,500
+But if you want that, hey, I as the director of medical writing team should be allowed to make certain changes.
+
+178
+00:15:16,500 --> 00:15:18,500
+We can have those customizations in place.
+
+179
+00:15:18,500 --> 00:15:19,500
+Okay.
+
+180
+00:15:19,500 --> 00:15:25,500
+This is a dashboard that a medical writer will see or a reviewer.
+
+181
+00:15:25,500 --> 00:15:31,500
+Once you add them to the platform will see what is the total CSRs that they are working
+
+182
+00:15:32,000 --> 00:15:33,000
+on.
+
+183
+00:15:33,000 --> 00:15:36,000
+Is there any that they are generating for a reviewer?
+
+184
+00:15:36,000 --> 00:15:40,000
+They will not have an option to generate for completed.
+
+185
+00:15:40,000 --> 00:15:43,000
+This is when that is visible.
+
+186
+00:15:43,000 --> 00:15:47,000
+There are sometimes documents come in phases as well.
+
+187
+00:15:47,000 --> 00:15:56,000
+So we have recognized it and say your TLF is ready, but your ICF is not ready at this point of time or vice versa.
+
+188
+00:15:56,000 --> 00:16:01,500
+In that scenario, you can upload the rest of the documents and wait for the rest of the documents to arrive.
+
+189
+00:16:01,500 --> 00:16:05,500
+And then you can go ahead and complete the rest of the process steps.
+
+190
+00:16:05,500 --> 00:16:06,500
+Okay.
+
+191
+00:16:06,500 --> 00:16:10,500
+The board provides a unified view of the ongoing projects.
+
+192
+00:16:10,500 --> 00:16:18,500
+The platform also supports a range of medical documents like CTPs, INDs, NDAs and safety narratives.
+
+193
+00:16:18,500 --> 00:16:23,500
+Because documentation takes time and often cannot be created in one go.
+
+194
+00:16:23,500 --> 00:16:33,000
+The system allows medical writers to pause the creation process at any point, save to drafts and resumes seamlessly as new documents arrive.
+
+195
+00:16:33,000 --> 00:16:35,000
+To effectively gather data.
+
+196
+00:16:35,000 --> 00:16:37,000
+So this is one of the pages that I was talking about.
+
+197
+00:16:37,000 --> 00:16:40,000
+Hey, you might be looking at integration with different platforms.
+
+198
+00:16:40,000 --> 00:16:43,000
+For example, statistical analysis systems.
+
+199
+00:16:43,000 --> 00:16:51,000
+What we have seen is a lot of the medical writers tend to have or a lot of medical writing teams tend to use OneDrive as a share location.
+
+200
+00:16:51,000 --> 00:16:54,000
+So we have built out that integration for OneDrive.
+
+201
+00:16:54,000 --> 00:17:02,000
+The other one that he focused was SAS primarily because TLF was one thing that was really complicated for us.
+
+202
+00:17:02,000 --> 00:17:09,000
+So where we decided was, hey, let's build up the connector for SAS so that we don't have, we don't face problems down the line.
+
+203
+00:17:09,000 --> 00:17:10,000
+Okay.
+
+204
+00:17:10,000 --> 00:17:11,000
+Okay, good.
+
+205
+00:17:11,000 --> 00:17:25,000
+And the other one was a secure file because a lot of times what we have seen is sometimes some firms tend to store their files in a very secured server where limited or very controlled access is provided.
+
+206
+00:17:25,000 --> 00:17:27,000
+So we have built out those connectors as well.
+
+207
+00:17:27,000 --> 00:17:31,000
+We have explored up all of the connectors, for example, WebAlt, etc.
+
+208
+00:17:31,000 --> 00:17:38,000
+But for custom DMS, we'll have to look at whether you have, whether you provide API or not.
+
+209
+00:17:38,000 --> 00:17:40,000
+And then we'll be able to have the integration place.
+
+210
+00:18:10,000 --> 00:18:19,000
+So you might be looking at certain, if you're looking at US submission, we'll be focusing on FDA.
+
+211
+00:18:19,000 --> 00:18:22,000
+As of right now, I have integrated FDA guidelines.
+
+212
+00:18:22,000 --> 00:18:27,000
+But if you're focused on European submissions, then we'll have to integrate EMA guidelines as well.
+
+213
+00:18:27,000 --> 00:18:28,000
+Yeah.
+
+214
+00:18:28,000 --> 00:18:30,000
+As of right now, I have focused only on FDA guidelines.
+
+215
+00:18:30,000 --> 00:18:32,000
+Okay, that is fine.
+
+216
+00:18:32,000 --> 00:18:47,000
+So this is just a validation methodology that we are following.
+
+217
+00:18:47,000 --> 00:18:54,000
+So what happens is adverse events, A, it starts with A, you might make an error.
+
+218
+00:18:54,000 --> 00:19:00,000
+That's humanly possible that you might mistakenly click on the next entry in the list while you're uploading the documents.
+
+219
+00:19:00,000 --> 00:19:05,000
+Maybe you say uploaded approval letter or maybe you uploaded CDPs because that was just below it.
+
+220
+00:19:05,000 --> 00:19:10,000
+So in that case, what we say is we'll not stop you from uploading the document, but we'll just flag it up.
+
+221
+00:19:10,000 --> 00:19:13,000
+Hey, you might have uploaded erroneously.
+
+222
+00:19:13,000 --> 00:19:16,000
+It might not be the document that you were looking to upload.
+
+223
+00:19:16,000 --> 00:19:21,000
+So that is just flagged up, but we allow the user because they understand more about the entire document.
+
+224
+00:19:21,000 --> 00:19:23,000
+Okay, good.
+
+225
+00:19:24,000 --> 00:19:30,000
+And then they can view the document as well.
+
+226
+00:19:30,000 --> 00:19:33,000
+So you can view the PDF file and you can delete that uploaded file.
+
+227
+00:19:33,000 --> 00:19:35,000
+It is entirely up to you.
+
+228
+00:19:35,000 --> 00:19:36,000
+Okay.
+
+229
+00:19:36,000 --> 00:19:40,000
+So so far what we have seen is one, two, three clicks as of right now.
+
+230
+00:19:40,000 --> 00:19:45,000
+And of course, this document upload, this document upload can also be customized.
+
+231
+00:19:45,000 --> 00:19:52,000
+So for example, instead of, you know, uploading documents one by one, you can say that, hey, I will upload all of my documents to a specific file.
+
+232
+00:19:52,000 --> 00:19:55,000
+I will upload all of the documents to a specific folder.
+
+233
+00:19:55,000 --> 00:20:00,000
+Pull it out direct, pull out all of the required documents from this location and you'll guide it to that location and.
+
+234
+00:20:00,000 --> 00:20:03,619
+and it will automatically pull out all of the relevant documents because you already have
+
+235
+00:20:03,619 --> 00:20:07,619
+the SharePoint integration and if you are looking for other DMS integration then we
+
+236
+00:20:07,619 --> 00:20:08,619
+will do it accordingly.
+
+237
+00:20:08,619 --> 00:20:10,619
+Does that make sense?
+
+238
+00:20:10,619 --> 00:20:11,619
+Yes, yes.
+
+239
+00:20:11,619 --> 00:20:17,859
+So you don't have to upload TLS because you have degraded it with SAS or you have to upload
+
+240
+00:20:17,859 --> 00:20:20,319
+TLS as well?
+
+241
+00:20:20,319 --> 00:20:26,700
+Both can be taken into account because for TLF I believe I can integrate the queries
+
+242
+00:20:26,700 --> 00:20:29,359
+but you will not be providing me with queries one by one.
+
+243
+00:20:29,359 --> 00:20:34,559
+If SAS itself, if you have created the entire PDF in SAS or if you have created the entire
+
+244
+00:20:34,559 --> 00:20:39,680
+document whatever is required within SAS I can pull that out from SAS.
+
+245
+00:20:39,680 --> 00:20:43,640
+But if you have created a PDF file then I will pull it out from the PDF file.
+
+246
+00:20:43,640 --> 00:20:49,200
+It depends on what you wish to go forward with.
+
+247
+00:20:49,200 --> 00:20:54,079
+Incorrect files that might have been uploaded erroneously so that only the right contextual
+
+248
+00:20:54,079 --> 00:20:56,559
+data goes into the report.
+
+249
+00:20:56,559 --> 00:21:00,319
+Next, the user selects the output format.
+
+250
+00:21:00,319 --> 00:21:06,200
+Either ICHE3 CSR or Transcelerate CPT by default.
+
+251
+00:21:06,200 --> 00:21:08,160
+So you might be following a different format.
+
+252
+00:21:08,160 --> 00:21:13,000
+Maybe you have as a CRO you might be required to have different formats as well.
+
+253
+00:21:13,000 --> 00:21:17,839
+So we have built in that integration but we are focused on having an ICHE3 compliance
+
+254
+00:21:17,839 --> 00:21:24,599
+as first and foremost and we are focused on getting all of the 16 sections.
+
+255
+00:21:24,599 --> 00:21:28,680
+So you can deselect any specific section or you can have all of the 16 sections selected
+
+256
+00:21:28,680 --> 00:21:30,839
+that is entirely up to your purview.
+
+257
+00:21:30,839 --> 00:21:37,599
+All 16 sections are selected in line with ICHE3 guidelines while still giving the medical
+
+258
+00:21:37,599 --> 00:21:43,319
+writer the flexibility to remove any sections they do not want to generate.
+
+259
+00:21:43,319 --> 00:21:47,160
+Once configured the platform uses a multi-agent model to generate.
+
+260
+00:21:47,160 --> 00:21:53,160
+So after 5 clicks you will be at this particular screen and the multi-agent model at the back
+
+261
+00:21:53,160 --> 00:21:58,480
+and multiple agents will already be working on creating that final CSR for you.
+
+262
+00:21:58,480 --> 00:22:04,279
+Create multiple sections in parallel helping accelerate the overall CSR creation process.
+
+263
+00:22:04,279 --> 00:22:08,960
+Some sections such as the table of contents and references are generated only after the
+
+264
+00:22:08,960 --> 00:22:12,119
+main content sections are completed.
+
+265
+00:22:12,119 --> 00:22:17,400
+Medical writers can also view live logs showing which sections are being generated along with
+
+266
+00:22:17,400 --> 00:22:20,839
+a progress bar that tracks overall completion.
+
+267
+00:22:21,000 --> 00:22:23,400
+Each section is completed.
+
+268
+00:22:23,400 --> 00:22:30,279
+So this is one particular section or one particular functionality that I was talking about.
+
+269
+00:22:30,279 --> 00:22:34,599
+This is the view PDF piece and review the generated content.
+
+270
+00:22:34,599 --> 00:22:39,519
+The other one is the audit functionality.
+
+271
+00:22:39,519 --> 00:22:41,519
+So this is the audit functionality.
+
+272
+00:22:41,519 --> 00:22:43,599
+This was the audit version 1.0.
+
+273
+00:22:43,599 --> 00:22:48,480
+We have since gone forward to audit version 2.0.
+
+274
+00:22:48,639 --> 00:22:51,440
+This is a publicly available reference.
+
+275
+00:22:51,440 --> 00:22:54,680
+I'll tell you what we are doing right now.
+
+276
+00:22:54,680 --> 00:22:59,079
+So you'll see that this is talking about visibility.
+
+277
+00:22:59,079 --> 00:23:03,880
+So it is specifically mentioned this particular statement or from this particular
+
+278
+00:23:03,880 --> 00:23:07,639
+CDP.pdf page 116.
+
+279
+00:23:07,639 --> 00:23:14,559
+When we sent this to our medical writers they were like, hey, if I just get the page number
+
+280
+00:23:14,640 --> 00:23:15,880
+I still have to go to this.
+
+281
+00:23:15,880 --> 00:23:17,920
+I have to open this document file.
+
+282
+00:23:17,920 --> 00:23:22,160
+I have to navigate to this page and then I have to see whether this line matches or not.
+
+283
+00:23:22,160 --> 00:23:23,160
+Correct.
+
+284
+00:23:23,160 --> 00:23:24,160
+Correct.
+
+285
+00:23:24,160 --> 00:23:25,160
+This is good.
+
+286
+00:23:25,160 --> 00:23:26,160
+Yeah.
+
+287
+00:23:26,160 --> 00:23:27,160
+Can I go a step further?
+
+288
+00:23:27,160 --> 00:23:29,640
+Can I have this visibility here itself?
+
+289
+00:23:29,640 --> 00:23:30,920
+That is what they asked me.
+
+290
+00:23:30,920 --> 00:23:34,039
+So what we have done is we have created a small pop up over here.
+
+291
+00:23:34,039 --> 00:23:38,079
+So you will hover over it and a small pop up will open up.
+
+292
+00:23:38,079 --> 00:23:44,039
+This pop up will have the actual content which was used to create this particular statement.
+
+293
+00:23:45,000 --> 00:23:47,519
+So that is the audit process.
+
+294
+00:23:47,519 --> 00:23:53,319
+And wherever required it also changes the states to past tense.
+
+295
+00:23:53,319 --> 00:23:54,319
+Right.
+
+296
+00:23:54,319 --> 00:23:56,319
+To create decision.
+
+297
+00:23:56,319 --> 00:23:57,319
+It will be custom.
+
+298
+00:23:57,319 --> 00:23:58,319
+Yeah.
+
+299
+00:23:58,319 --> 00:23:59,319
+Okay.
+
+300
+00:23:59,319 --> 00:24:00,319
+Okay.
+
+301
+00:24:00,319 --> 00:24:08,000
+I'll tell you the rest of the features as well.
+
+302
+00:24:08,000 --> 00:24:13,400
+For example, you can have and not just for CTPs for monitoring visit reports as well for
+
+303
+00:24:13,400 --> 00:24:18,599
+other documents, whichever document is there, it will show the snippet for that.
+
+304
+00:24:18,599 --> 00:24:21,920
+It's just one issue for TLFs.
+
+305
+00:24:21,920 --> 00:24:27,200
+Since the tables tend to be so large, they are not very visible or they are a little
+
+306
+00:24:27,200 --> 00:24:32,360
+bit in a textual format because it is a table.
+
+307
+00:24:32,360 --> 00:24:37,319
+I cannot squeeze such a table in such a small window.
+
+308
+00:24:37,319 --> 00:24:42,039
+So TLFs is one thing that I will straight out say it is very difficult to view it in
+
+309
+00:24:42,039 --> 00:24:44,960
+such a small area.
+
+310
+00:24:44,960 --> 00:24:47,200
+For the rest of the documents, you will be able to do it.
+
+311
+00:24:47,200 --> 00:24:48,799
+I got it for shell.
+
+312
+00:24:48,799 --> 00:24:54,000
+You can just pull the information from protocol ICA, IV, whatever.
+
+313
+00:24:54,000 --> 00:24:55,000
+This is not shell.
+
+314
+00:24:55,000 --> 00:24:56,400
+This would not be a shell.
+
+315
+00:24:56,400 --> 00:24:57,599
+This would not be a mock shell.
+
+316
+00:24:57,599 --> 00:24:58,599
+This would be a complete CSR.
+
+317
+00:24:58,599 --> 00:24:59,599
+Integrated together with TL.
+
+318
+00:24:59,599 --> 00:25:06,840
+I know sections one to nine are taken from the protocols or source documents.
+
+319
+00:25:06,839 --> 00:25:21,279
+I will be interested in looking at the sections 10 to 16 where actually from TLFs interpretation
+
+320
+00:25:21,279 --> 00:25:22,279
+is done.
+
+321
+00:25:22,279 --> 00:25:26,480
+Is it possible with you, your tool to do that interpretation from the tables?
+
+322
+00:25:26,480 --> 00:25:27,480
+Yeah, it is possible.
+
+323
+00:25:27,480 --> 00:25:30,480
+Or create the tables for CSR?
+
+324
+00:25:30,480 --> 00:25:32,839
+Yeah, it has been done.
+
+325
+00:25:32,839 --> 00:25:33,839
+Okay.
+
+326
+00:25:33,839 --> 00:25:35,839
+Can you show me that part?
+
+327
+00:25:35,839 --> 00:25:38,039
+I am good with this.
+
+328
+00:25:38,039 --> 00:25:39,039
+Got it.
+
+329
+00:25:39,039 --> 00:25:41,839
+Into where they generate you any section.
+
+330
+00:25:41,839 --> 00:25:47,440
+So Sudeh, would you like to see it right now or should we have another follow up session
+
+331
+00:25:47,440 --> 00:25:51,119
+to just showcase it to you?
+
+332
+00:25:51,119 --> 00:25:52,119
+You mentioned 15 minutes.
+
+333
+00:25:52,119 --> 00:25:54,400
+I have already gone some time over it.
+
+334
+00:25:54,400 --> 00:25:55,400
+Right.
+
+335
+00:25:55,400 --> 00:25:57,839
+I just want to be cognizant of the time as well.
+
+336
+00:25:57,839 --> 00:25:58,839
+Let me know when what works for you.
+
+337
+00:25:58,839 --> 00:25:59,839
+Okay, we can have another call.
+
+338
+00:25:59,839 --> 00:26:07,200
+I just was interested in looking if we can interpret the data from TLFs.
+
+339
+00:26:07,200 --> 00:26:08,839
+So I tested it out.
+
+340
+00:26:08,839 --> 00:26:14,440
+What we have done is as of right now, we have tested it out with up to about 15,000, it was
+
+341
+00:26:14,440 --> 00:26:16,839
+15,000 or 12,000 page TLF.
+
+342
+00:26:16,839 --> 00:26:17,839
+Okay.
+
+343
+00:26:17,839 --> 00:26:18,839
+12,000 page TLF.
+
+344
+00:26:18,839 --> 00:26:24,799
+So we have thrown about 12,000 page TLF added to see if it fails.
+
+345
+00:26:24,799 --> 00:26:26,839
+It hasn't failed so far.
+
+346
+00:26:26,839 --> 00:26:27,839
+Okay.
+
+347
+00:26:27,839 --> 00:26:31,759
+If you are able to break it, they'll have to figure out how to make sure that it does
+
+348
+00:26:31,759 --> 00:26:32,759
+not break.
+
+349
+00:26:32,759 --> 00:26:38,359
+How much time it will take you to show me how the text is interpreted from TLFs.
+
+350
+00:26:38,359 --> 00:26:44,119
+Then I can still stay on the call for the next five, 10 minutes or you will need some
+
+351
+00:26:44,119 --> 00:26:48,839
+times to pull that video.
+
+352
+00:26:48,839 --> 00:26:50,839
+Okay.
+
+353
+00:26:50,839 --> 00:27:00,839
+Let me see if the server is up or not.
+
+354
+00:27:00,839 --> 00:27:03,839
+Anything specific that you want to see?
+
+355
+00:27:03,839 --> 00:27:05,279
+Mainly efficacy tables.
+
+356
+00:27:05,279 --> 00:27:11,839
+If they can, if your tool can interpret efficacy data from the tables.
+
+357
+00:27:11,839 --> 00:27:12,839
+Got it.
+
+358
+00:27:12,839 --> 00:27:16,639
+Let me try and see if this server is up or not.
+
+359
+00:27:16,639 --> 00:27:22,639
+If it is up, I'll be able to show this to you right now.
+
+360
+00:27:22,639 --> 00:27:32,240
+So while I check out the server, any other thoughts on this platform right now?
+
+361
+00:27:32,240 --> 00:27:42,200
+So the thing you have, you showed me, writing section one to nine from protocol or SAP is
+
+362
+00:27:42,200 --> 00:27:43,880
+easy task for medical writer.
+
+363
+00:27:43,880 --> 00:27:49,440
+They just have to take the text, copy past it into CSR, just change the tense because
+
+364
+00:27:49,440 --> 00:27:51,119
+the trial is already completed.
+
+365
+00:27:51,119 --> 00:27:53,559
+They make it in the past tense.
+
+366
+00:27:53,559 --> 00:27:55,079
+So that is easily done.
+
+367
+00:27:55,079 --> 00:28:00,960
+Main part is the result section which starts from section 10 and whether your tool is able
+
+368
+00:28:00,960 --> 00:28:03,119
+to interpret the data from tables.
+
+369
+00:28:03,119 --> 00:28:04,279
+That's what I'm interested.
+
+370
+00:28:04,279 --> 00:28:09,000
+If it can do that, then it will be really useful for medical writer.
+
+371
+00:28:09,000 --> 00:28:15,000
+Of course, medical writer will review and refine the text and we'll see how, if the interpretation
+
+372
+00:28:15,000 --> 00:28:16,880
+is correct or not.
+
+373
+00:28:16,880 --> 00:28:22,119
+But if that can be done with the tool, that will be really interesting.
+
+374
+00:28:22,119 --> 00:28:26,759
+Got it.
+
+375
+00:28:26,759 --> 00:28:31,720
+All right.
+
+376
+00:28:31,720 --> 00:28:38,519
+Let me share my screen real quick.
+
+377
+00:28:38,519 --> 00:28:43,519
+Is it visible?
+
+378
+00:28:43,519 --> 00:28:48,519
+Yes, it is visible.
+
+379
+00:28:48,519 --> 00:28:49,519
+Yeah.
+
+380
+00:28:49,519 --> 00:28:59,519
+So I believe you are more interested in section 13 for the discussion and overall conclusion.
+
+381
+00:28:59,519 --> 00:29:23,519
+So this is what tables actually looks like.
+
+382
+00:29:23,519 --> 00:29:30,519
+For the rest of them, it is much more clearer.
+
+383
+00:29:30,519 --> 00:29:31,519
+Okay.
+
+384
+00:29:31,519 --> 00:29:36,519
+This is good.
+
+385
+00:29:36,519 --> 00:29:42,400
+Any other table you have in this section which you can show me?
+
+386
+00:29:42,400 --> 00:29:44,519
+But tables are all there.
+
+387
+00:29:44,519 --> 00:29:45,519
+Okay.
+
+388
+00:29:45,519 --> 00:29:46,519
+Okay.
+
+389
+00:29:46,519 --> 00:29:59,519
+So, do you have anything related to any end point?
+
+390
+00:29:59,519 --> 00:30:10,519
+This is an end point.
+
+391
+00:30:00,000 --> 00:30:11,000
+population and this is okay. If it is the results I would like to see. Okay let me see if it
+
+392
+00:30:11,000 --> 00:30:23,000
+is available over there. This is the discussion and overall conclusions is fine. Okay. Okay let me see if I can use the
+
+393
+00:30:54,000 --> 00:31:06,000
+Okay this is I believe. The table was huge and the entire piece was pulled out.
+
+394
+00:31:09,000 --> 00:31:12,000
+I'll have to keep scrolling for some time for this entire piece.
+
+395
+00:31:12,000 --> 00:31:26,000
+If table of PCU, multiple tables are going on there. Anything specific that you would like to see that I can have that?
+
+396
+00:31:26,000 --> 00:31:41,000
+Can you just stop? I will just like to see how they have interpreted it because if I
+
+397
+00:31:41,000 --> 00:31:45,000
+was trying to see the same algorithm.
+
+398
+00:32:12,000 --> 00:32:16,000
+Okay.
+
+399
+00:32:18,000 --> 00:32:22,000
+So for me some data was not available. So will you some?
+
+400
+00:32:22,000 --> 00:32:28,000
+Okay how does it interpret just I am curious to know from previous CSRs it takes the takes
+
+401
+00:32:28,000 --> 00:32:32,000
+compare the table and accordingly give the interpretation.
+
+402
+00:32:32,000 --> 00:32:41,000
+No previous CSRs are used to understand how you like to generate the content or what is the special aspects that you like to have or what are the
+
+403
+00:32:41,000 --> 00:32:47,000
+special aspects that your particular organization likes to have in their final report. Okay.
+
+404
+00:32:49,000 --> 00:32:57,000
+So if all of this information for example you can see I did not have all the documents I just had a couple of documents so I generated whatever was available.
+
+405
+00:32:58,000 --> 00:33:06,000
+Okay fine. Okay looks good but yeah I will get back to you.
+
+406
+00:33:06,000 --> 00:33:13,000
+Sure. Let me see if this one has a little bit of more of the data that you are looking at.
+
+407
+00:33:14,000 --> 00:33:23,000
+This is already generated content you are showing me right?
+
+408
+00:33:23,000 --> 00:33:27,000
+Yeah this is how do you create it?
+
+409
+00:33:27,000 --> 00:33:31,000
+That is my question to you.
+
+410
+00:33:31,000 --> 00:33:38,000
+I enter the study details and description and then I move forward to the next one.
+
+411
+00:33:38,000 --> 00:33:43,000
+Okay and in the entire CSR is created.
+
+412
+00:33:43,000 --> 00:33:44,000
+Okay.
+
+413
+00:33:44,000 --> 00:33:45,000
+Yeah.
+
+414
+00:33:45,000 --> 00:33:48,000
+Okay got it.
+
+415
+00:33:48,000 --> 00:33:50,000
+Okay.
+
+416
+00:33:50,000 --> 00:33:53,000
+Okay Himanshu looks good.
+
+417
+00:33:53,000 --> 00:33:56,000
+I will get back to you.
+
+418
+00:33:56,000 --> 00:34:04,000
+If I think we should go ahead with it then probably involve my colleagues but yeah I will get back to you.
+
+419
+00:34:04,000 --> 00:34:06,000
+Alright cool.
+
+420
+00:34:06,000 --> 00:34:07,000
+Okay.
+
+421
+00:34:07,000 --> 00:34:09,000
+Thanks for the thank you.
+
+422
+00:34:09,000 --> 00:34:10,000
+Bye.
+
