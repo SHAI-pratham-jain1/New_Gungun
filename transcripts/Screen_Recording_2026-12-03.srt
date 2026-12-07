@@ -1,0 +1,940 @@
+1
+00:00:00,000 --> 00:00:03,280
+as happened with the CIO of the trust, for instance,
+
+2
+00:00:03,280 --> 00:00:07,280
+and help alleviate some of the fears.
+
+3
+00:00:09,279 --> 00:00:12,640
+Because I appreciate that they feel like that,
+
+4
+00:00:12,640 --> 00:00:15,839
+but the rest of the GLHs are all moving to AWS.
+
+5
+00:00:18,960 --> 00:00:24,160
+Because they know to scale to the levels that got a use cloud.
+
+6
+00:00:25,359 --> 00:00:27,280
+Because they need to scale and share data.
+
+7
+00:00:27,519 --> 00:00:30,320
+So these guys...
+
+8
+00:00:30,320 --> 00:00:31,760
+And we don't have the support,
+
+9
+00:00:31,760 --> 00:00:33,760
+and any of those conversations.
+
+10
+00:00:33,760 --> 00:00:38,480
+And they won't be the first ones to raise, you know,
+
+11
+00:00:38,480 --> 00:00:39,760
+uncertainties or doubts.
+
+12
+00:00:39,760 --> 00:00:41,920
+And we've got quite a few of the answers.
+
+13
+00:00:41,920 --> 00:00:42,960
+So happy to support.
+
+14
+00:00:44,240 --> 00:00:46,000
+Yeah. And I think that, you know,
+
+15
+00:00:46,000 --> 00:00:47,680
+there's a political element to this as well.
+
+16
+00:00:48,560 --> 00:00:50,799
+You know, but there's also, you know,
+
+17
+00:00:51,680 --> 00:00:55,439
+they've also backing up a lot of their work into AWS
+
+18
+00:00:55,439 --> 00:00:56,320
+at this moment in time.
+
+19
+00:00:56,320 --> 00:00:59,039
+So the people you're speaking to might not know
+
+20
+00:00:59,039 --> 00:01:02,640
+the GMS in Manchester is already running stuff on AWS.
+
+21
+00:01:04,480 --> 00:01:05,680
+Got it. Sure.
+
+22
+00:01:06,799 --> 00:01:10,000
+So what I'll do is let me bring in the project manager
+
+23
+00:01:10,000 --> 00:01:11,439
+and see if she would be available.
+
+24
+00:01:12,319 --> 00:01:15,200
+And try to have a bit more in-depth understanding
+
+25
+00:01:15,200 --> 00:01:16,799
+about how this can be taken forward.
+
+26
+00:01:17,920 --> 00:01:21,039
+For context window, I'll provide you with a little bit
+
+27
+00:01:21,039 --> 00:01:22,240
+of what we have been working on.
+
+28
+00:01:22,240 --> 00:01:25,760
+So this is just a snapshot of, you know,
+
+29
+00:01:25,760 --> 00:01:27,840
+the couple of things that we have been working together
+
+30
+00:01:27,840 --> 00:01:31,520
+with the NHS in particular in the Northwest region.
+
+31
+00:01:32,960 --> 00:01:35,680
+This is the entire base platform that we have created
+
+32
+00:01:36,320 --> 00:01:37,600
+for the pedigree charts.
+
+33
+00:01:37,600 --> 00:01:40,960
+As of right now, we are in a much more smaller segment
+
+34
+00:01:40,960 --> 00:01:44,080
+for the entire NHS or the MFD trust as a whole.
+
+35
+00:01:44,080 --> 00:01:47,600
+But we have gone forward quite further down the road
+
+36
+00:01:47,600 --> 00:01:51,520
+and we have ensured that even though we are specialized
+
+37
+00:01:51,520 --> 00:01:54,880
+in a very small segment, but we have gathered
+
+38
+00:01:54,879 --> 00:01:56,479
+or we have built up our own specialty
+
+39
+00:01:56,479 --> 00:01:57,439
+in this particular segment.
+
+40
+00:01:58,159 --> 00:02:00,640
+So you might not know a lot of the details
+
+41
+00:02:00,640 --> 00:02:02,879
+about the other aspects that are brought forward
+
+42
+00:02:02,879 --> 00:02:05,920
+from all data we are undertaking.
+
+43
+00:02:05,920 --> 00:02:08,719
+But within the pedigree chart segment creation as a whole,
+
+44
+00:02:08,719 --> 00:02:11,199
+we are quite familiar with the entire process
+
+45
+00:02:11,199 --> 00:02:13,439
+and the solution is quite mature at this point of time.
+
+46
+00:02:14,400 --> 00:02:20,079
+Okay. I guess it'd be good to just have a bit more
+
+47
+00:02:20,079 --> 00:02:22,159
+information on like the solution.
+
+48
+00:02:22,560 --> 00:02:26,799
+Does it be applied into an AWS?
+
+49
+00:02:27,520 --> 00:02:29,120
+Customers in AWS account?
+
+50
+00:02:29,120 --> 00:02:29,680
+Yeah.
+
+51
+00:02:29,680 --> 00:02:31,680
+And what's the move to market?
+
+52
+00:02:31,680 --> 00:02:36,800
+Is it marketplace or do you just deploy it as software
+
+53
+00:02:36,800 --> 00:02:38,000
+in that account for the customer?
+
+54
+00:02:39,840 --> 00:02:44,000
+So the marketplace, we'll provide you with the entire platform.
+
+55
+00:02:45,359 --> 00:02:48,240
+My main goal would be to ensure that I can provide
+
+56
+00:02:48,240 --> 00:02:49,199
+the services for that.
+
+57
+00:02:50,079 --> 00:02:51,679
+Once it is in their environment,
+
+58
+00:02:51,679 --> 00:02:54,560
+hey, it is up to you how much you want to utilize that.
+
+59
+00:02:55,280 --> 00:02:55,519
+Yeah.
+
+60
+00:02:55,519 --> 00:02:57,280
+So it's not on the subscription basis.
+
+61
+00:02:57,280 --> 00:03:02,319
+It's much more on the basis of it will build up customized for you.
+
+62
+00:03:02,319 --> 00:03:04,799
+And then you can take it forward as much as you want
+
+63
+00:03:04,799 --> 00:03:05,919
+or as little as you want.
+
+64
+00:03:06,799 --> 00:03:13,199
+Yeah. And again, I've not done much work
+
+65
+00:03:13,199 --> 00:03:15,039
+with pedigree charts in the past.
+
+66
+00:03:15,039 --> 00:03:18,560
+Is this designed for a pedigree chart?
+
+67
+00:03:19,519 --> 00:03:25,679
+Used for frontline clinicians that engage in patients
+
+68
+00:03:25,679 --> 00:03:29,280
+and trying to understand the genetic history of the family.
+
+69
+00:03:30,239 --> 00:03:33,519
+Yeah. Are they used in research anywhere?
+
+70
+00:03:35,280 --> 00:03:37,439
+They are used to provide additional information
+
+71
+00:03:37,439 --> 00:03:38,560
+to the research centers.
+
+72
+00:03:39,439 --> 00:03:42,799
+For example, for your cancer research,
+
+73
+00:03:42,799 --> 00:03:45,519
+for your cardiology, for your neurology.
+
+74
+00:03:46,239 --> 00:03:48,159
+So in those segments in particular,
+
+75
+00:03:48,159 --> 00:03:50,400
+that is where these pedigree charts really shine there.
+
+76
+00:03:51,120 --> 00:03:56,000
+Yeah. And where the data that goes into the models,
+
+77
+00:03:57,680 --> 00:04:00,960
+is that all like interview data with patients
+
+78
+00:04:00,960 --> 00:04:03,519
+or is that taken from patient records as well?
+
+79
+00:04:05,519 --> 00:04:06,079
+Both of them.
+
+80
+00:04:06,960 --> 00:04:07,280
+Okay.
+
+81
+00:04:08,479 --> 00:04:11,439
+So the first part of it is obviously gathering information
+
+82
+00:04:11,439 --> 00:04:17,279
+about what is required so that this pedigree chart can be built out.
+
+83
+00:04:17,279 --> 00:04:20,239
+And the other piece is for the existing pedigree charts as well.
+
+84
+00:04:20,239 --> 00:04:24,079
+So they are sitting on a huge repository of previous pedigree charts
+
+85
+00:04:24,079 --> 00:04:25,519
+for their existing patients.
+
+86
+00:04:25,519 --> 00:04:29,039
+So they can be directly digitized up using the base platform.
+
+87
+00:04:29,919 --> 00:04:30,959
+Right. Okay.
+
+88
+00:04:30,959 --> 00:04:32,239
+You just scan it up.
+
+89
+00:04:32,239 --> 00:04:34,000
+You just provide it with the scanned image.
+
+90
+00:04:34,000 --> 00:04:36,000
+It will take care of doctors in writing.
+
+91
+00:04:36,719 --> 00:04:39,359
+I don't know how it manages to do that,
+
+92
+00:04:39,359 --> 00:04:41,199
+but it is able to take care of that.
+
+93
+00:04:41,199 --> 00:04:43,679
+And let me get it right then.
+
+94
+00:04:43,680 --> 00:04:47,519
+This is a solution to take a hand-drawn chart
+
+95
+00:04:47,519 --> 00:04:51,360
+and digitize it into a digital workflow.
+
+96
+00:04:52,560 --> 00:04:53,759
+Yeah. That is one of them.
+
+97
+00:04:54,959 --> 00:05:02,079
+And then if they were already running this system,
+
+98
+00:05:03,120 --> 00:05:06,000
+they would just capture that data into this tool
+
+99
+00:05:06,000 --> 00:05:08,079
+and it would build it for them natively.
+
+100
+00:05:09,199 --> 00:05:10,480
+Yeah. Okay.
+
+101
+00:05:13,680 --> 00:05:16,480
+Okay. So let's share forward this with you as well
+
+102
+00:05:16,480 --> 00:05:18,879
+so that this can be used for your reference piece.
+
+103
+00:05:18,879 --> 00:05:24,240
+Yeah. If you can send me a bit of information on it,
+
+104
+00:05:25,519 --> 00:05:27,600
+the other side, what will be interesting is,
+
+105
+00:05:27,600 --> 00:05:30,720
+do you know who your AWS partner development manager is?
+
+106
+00:05:33,120 --> 00:05:36,480
+So as of right now, AWS has put down a limit
+
+107
+00:05:36,480 --> 00:05:39,280
+that unless and until you are in the very global elite tier
+
+108
+00:05:39,279 --> 00:05:42,959
+or you're providing AWS with what,
+
+109
+00:05:42,959 --> 00:05:45,919
+100 million or plus of revenue, you're not going to have a medium.
+
+110
+00:05:45,919 --> 00:05:47,919
+So unfortunately, I don't have a partner.
+
+111
+00:05:47,919 --> 00:05:48,639
+You can't manage it.
+
+112
+00:05:48,639 --> 00:05:49,439
+You can't manage it.
+
+113
+00:05:49,439 --> 00:05:50,239
+Yeah. Unmanage it.
+
+114
+00:05:52,239 --> 00:05:56,239
+Okay.
+
+115
+00:05:58,399 --> 00:06:01,759
+Okay. Well, I think, like for me,
+
+116
+00:06:02,559 --> 00:06:04,319
+you can send over some information.
+
+117
+00:06:04,959 --> 00:06:06,959
+I can share it with some people internally.
+
+118
+00:06:10,239 --> 00:06:12,319
+And then if you can connect with Gemma,
+
+119
+00:06:13,919 --> 00:06:18,000
+you know, to help connect to the people you're speaking to in Manchester,
+
+120
+00:06:18,799 --> 00:06:21,359
+you know, hopefully we can get involved in some conversations there.
+
+121
+00:06:22,559 --> 00:06:24,639
+Sure. Sounds good. So I'll take up that.
+
+122
+00:06:25,519 --> 00:06:27,199
+And then one more final question.
+
+123
+00:06:27,199 --> 00:06:34,479
+Have you got any idea on how much monthly revenue this generates on AWS
+
+124
+00:06:34,479 --> 00:06:35,599
+from a billing point of view?
+
+125
+00:06:35,600 --> 00:06:39,360
+I would have to refer to the project manager for that.
+
+126
+00:06:40,000 --> 00:06:44,960
+Okay. Or do the DevOps team that is working over there in it?
+
+127
+00:06:46,080 --> 00:06:50,400
+Okay. Yeah. That will be interesting for us.
+
+128
+00:06:50,400 --> 00:06:52,240
+Because obviously if it's $10 million a year,
+
+129
+00:06:52,240 --> 00:06:54,160
+for instance, it's going to get everybody's interest.
+
+130
+00:06:54,720 --> 00:06:58,240
+Yeah. If it's $1,000 a year, you know what I mean?
+
+131
+00:06:58,240 --> 00:07:02,560
+It's useful. But you know, when you've got a $20 million target,
+
+132
+00:07:03,519 --> 00:07:05,759
+it might not necessarily be at the top of the list.
+
+133
+00:07:05,759 --> 00:07:10,240
+So we need to make it easy to be deployed and be able for the trust.
+
+134
+00:07:10,240 --> 00:07:10,480
+Yeah.
+
+135
+00:07:12,720 --> 00:07:15,360
+So what happens is, since it's a platform that has been built out,
+
+136
+00:07:15,360 --> 00:07:17,040
+and it is a pretty mature platform,
+
+137
+00:07:17,040 --> 00:07:20,800
+it is pretty much easier to take it forward together with the AWS team.
+
+138
+00:07:20,800 --> 00:07:25,680
+So I'm not looking, if you've taken a look at the other,
+
+139
+00:07:25,680 --> 00:07:30,399
+the other pending, the chart, create the other platforms that are there,
+
+140
+00:07:30,479 --> 00:07:37,359
+they operate much more on the per chart creation module,
+
+141
+00:07:37,359 --> 00:07:40,319
+or they work on similar modules, since they are offering a complete,
+
+142
+00:07:40,319 --> 00:07:41,839
+or they are offering a product.
+
+143
+00:07:41,839 --> 00:07:44,959
+I'm not a product organization. I'm a services organization.
+
+144
+00:07:45,599 --> 00:07:49,359
+So what we end up doing is, I end up creating a platform.
+
+145
+00:07:49,359 --> 00:07:51,279
+Since this platform has shown success,
+
+146
+00:07:51,279 --> 00:07:55,359
+now I'm ready to take it forward to other organizations within NHS.
+
+147
+00:07:55,359 --> 00:07:58,719
+And in short, since it was already built up over two years,
+
+148
+00:07:58,720 --> 00:08:01,200
+now I'm ready to take it forward to other organizations.
+
+149
+00:08:01,200 --> 00:08:03,920
+It will just be a services component that will be built out.
+
+150
+00:08:04,560 --> 00:08:06,080
+So they would have real cost,
+
+151
+00:08:06,080 --> 00:08:10,720
+and they can adopt it pretty much faster than what an existing platform would require.
+
+152
+00:08:11,360 --> 00:08:15,840
+What AWS services does it use? Is it, is it bedrock and?
+
+153
+00:08:18,960 --> 00:08:22,240
+I'm, I think it is on EC2,
+
+154
+00:08:22,240 --> 00:08:24,640
+I think it is running on AWS EC2 instances.
+
+155
+00:08:25,360 --> 00:08:29,919
+Apart from that, a more indebted is not something that I have unfortunately.
+
+156
+00:08:30,719 --> 00:08:31,759
+Okay, okay.
+
+157
+00:08:31,759 --> 00:08:38,319
+Because obviously if it's driving AWS AI services consumption,
+
+158
+00:08:39,199 --> 00:08:40,879
+like bedrock and things like that,
+
+159
+00:08:42,080 --> 00:08:45,519
+it then qualifies for certain investment mechanisms.
+
+160
+00:08:48,399 --> 00:08:51,360
+So we may be able to apply some of them to some of the,
+
+161
+00:08:51,759 --> 00:08:53,679
+you know, the deployments.
+
+162
+00:08:54,879 --> 00:09:00,639
+Would it be possible to share which funding would be available for the end customer to take it
+
+163
+00:09:00,639 --> 00:09:02,240
+onto the AWS AI module?
+
+164
+00:09:03,279 --> 00:09:06,960
+No, because there's that many different funding mechanisms and pots internally.
+
+165
+00:09:07,759 --> 00:09:11,759
+It all depends on the annual run rate of the,
+
+166
+00:09:11,759 --> 00:09:15,120
+the solution and the types of services it drives.
+
+167
+00:09:15,120 --> 00:09:16,960
+Yeah, if it is just EC2,
+
+168
+00:09:16,960 --> 00:09:19,919
+there's probably not going to be much available, if anything.
+
+169
+00:09:20,639 --> 00:09:21,759
+Got it.
+
+170
+00:09:21,840 --> 00:09:28,080
+Maybe our map funding, but then that's only for partners that have got the map competency.
+
+171
+00:09:28,639 --> 00:09:28,879
+Yeah.
+
+172
+00:09:30,319 --> 00:09:31,519
+And again, that's the other thing.
+
+173
+00:09:31,519 --> 00:09:34,000
+It depends on what competencies you've got as well.
+
+174
+00:09:34,000 --> 00:09:37,439
+But if it's generating bedrock revenues,
+
+175
+00:09:39,039 --> 00:09:44,399
+and it's, I don't know, let's just say it's half a million dollars a year of bedrock use, whatever,
+
+176
+00:09:45,759 --> 00:09:51,600
+and positive, it would qualify for some investment programs where we might be able
+
+177
+00:09:51,600 --> 00:09:56,320
+to give the customers guaranteed amount of credits for a period of time
+
+178
+00:09:57,200 --> 00:09:59,840
+to run it or it may even unlock.
+
+179
+00:10:00,000 --> 00:10:04,279
+cash funding for yourselves towards the professional services.
+
+180
+00:10:04,279 --> 00:10:05,360
+Got it.
+
+181
+00:10:05,360 --> 00:10:07,600
+So since they are already on AWS,
+
+182
+00:10:07,600 --> 00:10:10,799
+I don't think the map would work out for them.
+
+183
+00:10:10,799 --> 00:10:12,440
+Migration assistance.
+
+184
+00:10:12,440 --> 00:10:17,600
+Well, in theory, this is a, you know, in theory,
+
+185
+00:10:17,600 --> 00:10:21,720
+if it was digitizing a paper-based process
+
+186
+00:10:21,720 --> 00:10:24,279
+or an on-premise run process into AWS,
+
+187
+00:10:24,279 --> 00:10:26,159
+then it could potentially qualify.
+
+188
+00:10:26,159 --> 00:10:29,519
+It just depends on, again, what it's running.
+
+189
+00:10:29,519 --> 00:10:30,360
+Got it.
+
+190
+00:10:32,279 --> 00:10:34,480
+But let me have...
+
+191
+00:10:34,480 --> 00:10:36,879
+Let me try and bring...
+
+192
+00:10:36,879 --> 00:10:40,240
+That's where you need the engagement of someone like Gemma
+
+193
+00:10:40,240 --> 00:10:43,440
+who can work our internal systems in the right way, yeah?
+
+194
+00:10:44,639 --> 00:10:46,759
+So that is the reason that we reshort to you
+
+195
+00:10:46,759 --> 00:10:47,720
+to try and understand,
+
+196
+00:10:47,720 --> 00:10:49,639
+hey, since you had this for a time,
+
+197
+00:10:49,639 --> 00:10:51,440
+I will match your product.
+
+198
+00:10:51,440 --> 00:10:53,519
+And I know that there is a requirement
+
+199
+00:10:53,519 --> 00:10:56,120
+for pedigree charts in NHS
+
+200
+00:10:56,120 --> 00:10:58,120
+and for digitizing those pedigree charts.
+
+201
+00:10:59,679 --> 00:11:02,279
+But I, myself as an individual,
+
+202
+00:11:02,279 --> 00:11:05,279
+myself as an organ or Shorthill as an organization,
+
+203
+00:11:05,279 --> 00:11:09,519
+we are not so well-pursed with the entire NHS setup
+
+204
+00:11:09,519 --> 00:11:10,600
+as much as you are,
+
+205
+00:11:10,600 --> 00:11:12,759
+because you are maybe interacting with them
+
+206
+00:11:12,759 --> 00:11:14,879
+on a daily or weekly basis.
+
+207
+00:11:14,879 --> 00:11:17,559
+So since you have greater visibility into it,
+
+208
+00:11:17,559 --> 00:11:19,360
+that's why I wanted to get in touch with you guys
+
+209
+00:11:19,360 --> 00:11:22,759
+to try and understand more about how we can really take this forward.
+
+210
+00:11:22,759 --> 00:11:26,200
+So instead of just being limited to one trust, that is MFT.
+
+211
+00:11:26,279 --> 00:11:30,080
+And within MFT as well, quite, you know,
+
+212
+00:11:30,080 --> 00:11:32,399
+working with a couple of teams over there.
+
+213
+00:11:32,399 --> 00:11:34,480
+So you wanted to expand into the entire MFT
+
+214
+00:11:34,480 --> 00:11:37,960
+or maybe entire NHS or I understand that entire NHS
+
+215
+00:11:37,960 --> 00:11:38,840
+would be very difficult
+
+216
+00:11:38,840 --> 00:11:41,600
+because of the existing commitments that they have.
+
+217
+00:11:41,600 --> 00:11:44,720
+Maybe we can look at NHS Northwest for pedigree charts.
+
+218
+00:11:46,080 --> 00:11:47,840
+So it's a very small niche,
+
+219
+00:11:47,840 --> 00:11:50,680
+but it is a niche that we specialize in.
+
+220
+00:11:50,680 --> 00:11:52,840
+Yeah, yeah, okay.
+
+221
+00:11:53,080 --> 00:11:56,240
+Like I said, if you can send a bit more detail over,
+
+222
+00:11:56,240 --> 00:11:58,799
+you know, and if you can speak to your PM
+
+223
+00:11:58,799 --> 00:12:01,799
+and understand a bit of the detail of, you know,
+
+224
+00:12:01,799 --> 00:12:05,240
+like deal value from an AWS point of view,
+
+225
+00:12:05,240 --> 00:12:09,680
+we can then align the appropriate resources to it
+
+226
+00:12:09,680 --> 00:12:12,879
+and to support that discussion, yeah?
+
+227
+00:12:12,879 --> 00:12:13,720
+Sure.
+
+228
+00:12:15,840 --> 00:12:19,159
+All right, so Gemma, I think I have a lot
+
+229
+00:12:19,159 --> 00:12:21,480
+that I need to get back to you with.
+
+230
+00:12:21,519 --> 00:12:23,600
+Let me try and work through them one by one
+
+231
+00:12:23,600 --> 00:12:25,559
+and get back here as soon as possible.
+
+232
+00:12:26,480 --> 00:12:28,799
+Thank you. Nice to meet you.
+
+233
+00:12:28,799 --> 00:12:30,120
+Thank you. Same here.
+
+234
+00:12:30,120 --> 00:12:31,039
+Cheers, bye-bye.
+
+235
+00:12:31,039 --> 00:12:31,879
+Cheers, guys.
+
