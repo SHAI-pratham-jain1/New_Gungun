@@ -1,6 +1,7 @@
 # Local Transcriber
 
-Transcribe meeting recordings on your own machine. **Nothing is uploaded** — no
+Transcribe meeting recordings on your own machine. Comes with a **drag-and-drop
+app window** (`python app.py`) and a **command line tool** (`python transcribe.py`). **Nothing is uploaded** — no
 cloud, no API key, no SharePoint step. Point it at a video and it writes
 `.txt`, `.srt` and `.md` transcripts.
 
@@ -49,7 +50,24 @@ python -c "import whisper; print('ok')"
 
 ---
 
-## 2. Use it
+## 2. Use it — the app window
+
+```bash
+python app.py
+```
+
+Your browser opens with a drop zone. Drag in a video, pick the quality and
+language, click **Transcribe**, watch the progress bar, then download the
+`.txt`, `.srt` or `.md`. Transcripts are also saved to the `transcripts/` folder.
+
+This is the easy option — no commands to remember after the first one.
+
+Options: `--port 9000` to change the port, `--out DIR` to change where
+transcripts are saved, `--no-browser` to not auto-open the browser.
+
+---
+
+## 3. Use it — the command line
 
 ```bash
 python transcribe.py meeting.mp4
@@ -94,7 +112,7 @@ python transcribe.py ./december-meetings --out ./transcripts --model medium
 
 ---
 
-## 3. Which model should I use?
+## 4. Which model should I use?
 
 | Model | Size | Speed (CPU) | When |
 |---|---|---|---|
@@ -111,7 +129,7 @@ With an NVIDIA GPU it is several times faster automatically.
 
 ---
 
-## 4. What it handles for you
+## 5. What it handles for you
 
 These are all real failure modes hit while transcribing the recordings in this
 repo — the tool now deals with each one:
@@ -133,7 +151,7 @@ repo — the tool now deals with each one:
 
 ---
 
-## 5. Troubleshooting
+## 6. Troubleshooting
 
 **`ffmpeg not found`** — install it (section 1) and **reopen your terminal**.
 On Windows the PATH only updates in new terminal windows.
@@ -161,7 +179,7 @@ nouns; don't rely on it for things like ID numbers without checking.
 
 ---
 
-## 6. Privacy
+## 7. Privacy
 
 Everything runs on your machine. The only network access is the one-time model
 download from OpenAI's CDN. Your recordings never leave your computer.
